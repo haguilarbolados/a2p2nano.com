@@ -487,12 +487,12 @@
 </nav>
 
 <div class="nav-mobile" id="nav-mobile">
-  <span class="nav-link" onclick="show('inicio');toggleMenu()">Inicio</span>
-  <span class="nav-link" onclick="show('quienes');toggleMenu()">Quiénes somos</span>
-  <span class="nav-link" onclick="show('investigacion');toggleMenu()">Investigación</span>
-  <span class="nav-link" onclick="show('vinculacion');toggleMenu()">Vinculación</span>
-  <span class="nav-link" onclick="show('datos');toggleMenu()">Resultados & datos</span>
-  <span class="nav-link" onclick="show('contacto');toggleMenu()">Contacto</span>
+  <span class="nav-link" onclick="show('inicio');toggleMenu()" data-t="nav-inicio">Inicio</span>
+  <span class="nav-link" onclick="show('quienes');toggleMenu()" data-t="nav-quienes">Quiénes somos</span>
+  <span class="nav-link" onclick="show('investigacion');toggleMenu()" data-t="nav-investigacion">Investigación</span>
+  <span class="nav-link" onclick="show('vinculacion');toggleMenu()" data-t="nav-vinculacion">Vinculación</span>
+  <span class="nav-link" onclick="show('datos');toggleMenu()" data-t="nav-datos">Resultados & datos</span>
+  <span class="nav-link" onclick="show('contacto');toggleMenu()" data-t="nav-contacto">Contacto</span>
 </div>
 
 <!-- ═══════ INICIO ═══════ -->
@@ -555,7 +555,7 @@
         </div>
       </div>
 
-      <div id="metrics-status" style="font-size:11px;color:var(--hint);font-style:italic;">Cargando datos desde OpenAlex...</div>
+      <div id="metrics-status" style="font-size:11px;color:var(--hint);font-style:italic;" data-t="metrics-loading">Cargando datos desde OpenAlex...</div>
     </div>
 
     <!-- Mapa de colaboraciones -->
@@ -605,19 +605,19 @@
     </div>
     <div class="news-grid">
       <div class="news-card">
-        <div class="news-tag">Publicación 2026</div>
+        <div class="news-tag" data-t="news-1-tag">Publicación 2026</div>
         <div class="news-title">Functionalized crosslinked polyesters incorporating fatty, coumarin, and PEG units: fluorescent hydrogels</div>
         <div class="news-date">European Polymer Journal, 2026</div>
       </div>
       <div class="news-card">
-        <div class="news-tag">Proyecto Fondecyt 2025</div>
-        <div class="news-title">Lanthanides-borates-based elastomer nanocomposites for flexible neutron shielding (1251697) — Investigador principal</div>
-        <div class="news-date">Inicio abril 2025</div>
+        <div class="news-tag" data-t="news-2-tag">Proyecto Fondecyt 2025</div>
+        <div class="news-title" data-t="news-2-title">Lanthanides-borates-based elastomer nanocomposites for flexible neutron shielding (1251697) — Investigador principal</div>
+        <div class="news-date" data-t="news-2-date">Inicio abril 2025</div>
       </div>
       <div class="news-card">
-        <div class="news-tag">Equipamiento 2025</div>
-        <div class="news-title">Adquisición del espectrómetro BDS 50 (dieléctrico/impedancia) FONDEQUIP — acceso nacional a espectroscopías de baja frecuencia</div>
-        <div class="news-date">Diciembre 2025</div>
+        <div class="news-tag" data-t="news-3-tag">Equipamiento 2025</div>
+        <div class="news-title" data-t="news-3-title">Adquisición del espectrómetro BDS 50 (dieléctrico/impedancia) FONDEQUIP — acceso nacional a espectroscopías de baja frecuencia</div>
+        <div class="news-date" data-t="news-3-date">Diciembre 2025</div>
       </div>
     </div>
   </div>
@@ -635,29 +635,29 @@
         </div>
         <span class="footer-name">A²P²·Nano Group</span>
       </div>
-      <p class="footer-desc">Advanced & Applied Polymer·Nanocomposite Research Group<br>
+      <p class="footer-desc" data-t="footer-desc-full">Advanced & Applied Polymer·Nanocomposite Research Group<br>
       <span style="font-size:11px;color:var(--hint);">Grupo de Investigación en Polímeros Avanzados, Aplicados y Nanocompositos</span><br>
       Departamento de Polímeros · Facultad de Ciencias Químicas<br>
       Universidad de Concepción, Chile</p>
     </div>
     <div>
-      <div class="footer-col-title">Secciones</div>
-      <span class="footer-link" onclick="show('inicio')">Inicio</span>
-      <span class="footer-link" onclick="show('quienes')">Quiénes somos</span>
-      <span class="footer-link" onclick="show('investigacion')">Investigación</span>
-      <span class="footer-link" onclick="show('vinculacion')">Vinculación</span>
-      <span class="footer-link" onclick="show('datos')">Resultados & datos</span>
+      <div class="footer-col-title" data-t="footer-secciones">Secciones</div>
+      <span class="footer-link" onclick="show('inicio')" data-t="nav-inicio">Inicio</span>
+      <span class="footer-link" onclick="show('quienes')" data-t="nav-quienes">Quiénes somos</span>
+      <span class="footer-link" onclick="show('investigacion')" data-t="nav-investigacion">Investigación</span>
+      <span class="footer-link" onclick="show('vinculacion')" data-t="nav-vinculacion">Vinculación</span>
+      <span class="footer-link" onclick="show('datos')" data-t="nav-datos">Resultados & datos</span>
     </div>
     <div>
-      <div class="footer-col-title">Contacto & perfiles</div>
+      <div class="footer-col-title" data-t="footer-contacto-perfiles">Contacto & perfiles</div>
       <div class="footer-contact-item"><i class="ti ti-mail"></i>hector.aguilar@udec.cl</div>
-      <div class="footer-contact-item"><i class="ti ti-map-pin"></i>Facultad de Ciencias Químicas, UdeC</div>
+      <div class="footer-contact-item" data-t="footer-fcq"><i class="ti ti-map-pin"></i>Facultad de Ciencias Químicas, UdeC</div>
       <div class="footer-contact-item"><i class="ti ti-brand-orcid"></i>ORCID: 0000-0002-5927-9494</div>
     </div>
   </div>
   <div class="footer-bottom">
     <span class="footer-bottom-l">© 2025 A²P²·Nano Group — Universidad de Concepción</span>
-    <span class="footer-bottom-l">Ciencia abierta · Datos FAIR · CC-BY 4.0</span>
+    <span class="footer-bottom-l" data-t="footer-fair">Ciencia abierta · Datos FAIR · CC-BY 4.0</span>
   </div>
 </section>
 
@@ -692,16 +692,16 @@
             <div class="profile-av">HAB</div>
             <div>
               <div class="profile-name">Dr. Héctor Aguilar Bolados</div>
-              <div class="profile-role">Investigador Principal · Profesor Asociado</div>
-              <div class="profile-inst">Departamento de Polímeros · FCQ · Universidad de Concepción</div>
+              <div class="profile-role" data-t="hab-role">Investigador Principal · Profesor Asociado</div>
+              <div class="profile-inst" data-t="hab-inst">Departamento de Polímeros · FCQ · Universidad de Concepción</div>
             </div>
           </div>
-          <p class="profile-body">Doctor en Química, Universidad de Chile (2015). Postdoctorado FONDECYT (2017–2020). Desde 2021 Profesor Asociado en el Departamento de Polímeros de la UdeC. Investiga nanocompositos elastoméricos para blindaje de radiación ionizante, grafeno funcionalizado y fluoroelastómeros de alto desempeño.</p>
+          <p class="profile-body" data-t="hab-body">Doctor en Química, Universidad de Chile (2015). Postdoctorado FONDECYT (2017–2020). Desde 2021 Profesor Asociado en el Departamento de Polímeros de la UdeC. Investiga nanocompositos elastoméricos para blindaje de radiación ionizante, grafeno funcionalizado y fluoroelastómeros de alto desempeño.</p>
           <div class="profile-tags">
-            <span class="ptag">Nanocompositos elastoméricos</span>
-            <span class="ptag">Grafeno funcionalizado</span>
-            <span class="ptag">Blindaje radiológico flexible</span>
-            <span class="ptag">Fluoroelastómeros</span>
+            <span class="ptag" data-t="hab-tag-1">Nanocompositos elastoméricos</span>
+            <span class="ptag" data-t="hab-tag-2">Grafeno funcionalizado</span>
+            <span class="ptag" data-t="hab-tag-3">Blindaje radiológico flexible</span>
+            <span class="ptag" data-t="hab-tag-4">Fluoroelastómeros</span>
           </div>
           <div class="profile-links">
             <a class="plink" href="https://orcid.org/0000-0002-5927-9494" target="_blank"><i class="ti ti-brand-orcid" style="font-size:14px"></i> ORCID: 0000-0002-5927-9494</a>
@@ -715,16 +715,16 @@
             <div class="profile-av">MD</div>
             <div>
               <div class="profile-name">Dr. Mohamed Dahrouch Redoine</div>
-              <div class="profile-role">Director · Profesor</div>
-              <div class="profile-inst">Departamento de Química Orgánica · FCQ · Universidad de Concepción</div>
+              <div class="profile-role" data-t="md-role">Director · Profesor</div>
+              <div class="profile-inst" data-t="md-inst">Departamento de Química Orgánica · FCQ · Universidad de Concepción</div>
             </div>
           </div>
-          <p class="profile-body">Doctor por la Universidad Paul Sabatier, Toulouse, Francia. Profesor en el Departamento de Química Orgánica de la UdeC con amplia trayectoria en síntesis de polímeros orgánicos y biopolímeros. Sus líneas incluyen hidrogeles biocompatibles y compuestos organometálicos con aplicaciones biomédicas.</p>
+          <p class="profile-body" data-t="md-body">Doctor por la Universidad Paul Sabatier, Toulouse, Francia. Profesor en el Departamento de Química Orgánica de la UdeC con amplia trayectoria en síntesis de polímeros orgánicos y biopolímeros. Sus líneas incluyen hidrogeles biocompatibles y compuestos organometálicos con aplicaciones biomédicas.</p>
           <div class="profile-tags">
-            <span class="ptag">Polímeros orgánicos</span>
-            <span class="ptag">Biopolímeros anfifílicos</span>
-            <span class="ptag">Hidrogeles biocompatibles</span>
-            <span class="ptag">Compuestos organometálicos</span>
+            <span class="ptag" data-t="md-tag-1">Polímeros orgánicos</span>
+            <span class="ptag" data-t="md-tag-2">Biopolímeros anfifílicos</span>
+            <span class="ptag" data-t="md-tag-3">Hidrogeles biocompatibles</span>
+            <span class="ptag" data-t="md-tag-4">Compuestos organometálicos</span>
           </div>
           <div class="profile-links">
             <a class="plink" href="https://orcid.org/0000-0002-1968-2190" target="_blank"><i class="ti ti-brand-orcid" style="font-size:14px"></i> ORCID: 0000-0002-1968-2190</a>
@@ -745,21 +745,21 @@
         <div class="team-card">
           <div class="team-top"><div class="av">MM</div>
           <div><div class="team-name">Dr. Maximiliano Martínez Cifuentes</div><div class="team-role">Universidad de Concepción</div></div></div>
-          <div class="team-line">Área: <strong>Química orgánica y computacional de materiales</strong></div>
+          <div class="team-line" data-t="collab-mm-area">Área: <strong>Química orgánica y computacional de materiales</strong></div>
           <div style="margin-top:8px;"><a href="https://orcid.org/0000-0003-2959-3164" target="_blank" style="font-size:11px;color:var(--g);display:inline-flex;align-items:center;gap:4px;"><i class="ti ti-brand-orcid" style="font-size:12px"></i> ORCID</a></div>
         </div>
 
         <div class="team-card">
           <div class="team-top"><div class="av">MJI</div>
           <div><div class="team-name">Dra. María José Inestrosa Izurieta</div><div class="team-role">CCHEN · Centro METS</div></div></div>
-          <div class="team-line">Área: <strong>Nanocompositos elastoméricos y materiales para transición energética</strong></div>
+          <div class="team-line" data-t="collab-mji-area">Área: <strong>Nanocompositos elastoméricos y materiales para transición energética</strong></div>
           <div style="margin-top:8px;"><a href="https://orcid.org/0000-0003-4225-7106" target="_blank" style="font-size:11px;color:var(--g);display:inline-flex;align-items:center;gap:4px;"><i class="ti ti-brand-orcid" style="font-size:12px"></i> ORCID</a></div>
         </div>
 
         <div class="team-card">
           <div class="team-top"><div class="av">FM</div>
-          <div><div class="team-name">Dr. Francisco Molina Palacios</div><div class="team-role">CCHEN · Director CEFNEN</div></div></div>
-          <div class="team-line">Área: <strong>Física nuclear, espectroscopía de neutrones y blindaje radiológico</strong></div>
+          <div><div class="team-name">Dr. Francisco Molina Palacios</div><div class="team-role" data-t="collab-fm-role">CCHEN · Director CEFNEN</div></div></div>
+          <div class="team-line" data-t="collab-fm-area">Área: <strong>Física nuclear, espectroscopía de neutrones y blindaje radiológico</strong></div>
           <div style="margin-top:8px;"><a href="https://orcid.org/0000-0002-9459-1336" target="_blank" style="font-size:11px;color:var(--g);display:inline-flex;align-items:center;gap:4px;"><i class="ti ti-brand-orcid" style="font-size:12px"></i> ORCID</a></div>
         </div>
 
@@ -777,39 +777,39 @@
         <div style="background:var(--bg);border:1px solid var(--border);border-left:3px solid #7B2D3E;border-radius:6px;padding:20px;">
           <div style="font-size:14px;font-weight:500;color:var(--text);margin-bottom:2px;">Prof. Dr. Mehrdad Yazdani-Pedram Zobeiri</div>
           <div style="font-size:11px;color:#7B2D3E;margin-bottom:3px;font-weight:500;">Universidad de Chile</div>
-          <div style="font-size:11px;color:var(--hint);margin-bottom:10px;">Dpto. Química Orgánica y Fisicoquímica · FCQ y Farmacéuticas · +40 años de trayectoria</div>
+          <div style="font-size:11px;color:var(--hint);margin-bottom:10px;" data-t="ment-1-dept">Dpto. Química Orgánica y Fisicoquímica · FCQ y Farmacéuticas · +40 años de trayectoria</div>
           <div style="font-size:10px;color:var(--hint);margin-bottom:8px;display:flex;gap:8px;flex-wrap:wrap;">
-            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;">Nanocompositos</span>
-            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;">Arcillas nanométricas</span>
-            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;">Biopolímeros</span>
+            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;" data-t="ment-1-tag-1">Nanocompositos</span>
+            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;" data-t="ment-1-tag-2">Arcillas nanométricas</span>
+            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;" data-t="ment-1-tag-3">Biopolímeros</span>
           </div>
-          <div style="font-size:12px;color:var(--muted);line-height:1.65;font-style:italic;">"Su visión pionera en química de polímeros en Chile estableció las bases sobre las que construimos cada nuevo compuesto. Nos enseñó que la paciencia en el laboratorio es inseparable del rigor intelectual."</div>
+          <div style="font-size:12px;color:var(--muted);line-height:1.65;font-style:italic;" data-t="ment-1-quote">"Su visión pionera en química de polímeros en Chile estableció las bases sobre las que construimos cada nuevo compuesto. Nos enseñó que la paciencia en el laboratorio es inseparable del rigor intelectual."</div>
           <div style="margin-top:10px;"><a href="https://orcid.org/0000-0002-8211-3652" target="_blank" style="font-size:11px;color:#7B2D3E;display:inline-flex;align-items:center;gap:4px;"><i class="ti ti-brand-orcid" style="font-size:12px"></i> ORCID</a></div>
         </div>
 
         <div style="background:var(--bg);border:1px solid var(--border);border-left:3px solid #7B2D3E;border-radius:6px;padding:20px;">
           <div style="font-size:14px;font-weight:500;color:var(--text);margin-bottom:2px;">Prof. Dr. Miguel Ángel López Manchado</div>
-          <div style="font-size:11px;color:#7B2D3E;margin-bottom:3px;font-weight:500;">ICTP-CSIC, Madrid, España</div>
-          <div style="font-size:11px;color:var(--hint);margin-bottom:10px;">Instituto de Ciencia y Tecnología de Polímeros · Profesor de Investigación</div>
+          <div style="font-size:11px;color:#7B2D3E;margin-bottom:3px;font-weight:500;" data-t="ment-2-inst">ICTP-CSIC, Madrid, España</div>
+          <div style="font-size:11px;color:var(--hint);margin-bottom:10px;" data-t="ment-2-dept">Instituto de Ciencia y Tecnología de Polímeros · Profesor de Investigación</div>
           <div style="font-size:10px;color:var(--hint);margin-bottom:8px;display:flex;gap:8px;flex-wrap:wrap;">
-            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;">Cauchos alto rendimiento</span>
-            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;">Elastómeros autoreparables</span>
-            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;">Grafeno en polímeros</span>
+            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;" data-t="ment-2-tag-1">Cauchos alto rendimiento</span>
+            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;" data-t="ment-2-tag-2">Elastómeros autoreparables</span>
+            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;" data-t="ment-2-tag-3">Grafeno en polímeros</span>
           </div>
-          <div style="font-size:12px;color:var(--muted);line-height:1.65;font-style:italic;">"Su trabajo en cauchos de alto rendimiento nos abrió la perspectiva internacional y nos enseñó a plantear preguntas con ambición científica real, conectando la ciencia básica con el impacto tecnológico."</div>
+          <div style="font-size:12px;color:var(--muted);line-height:1.65;font-style:italic;" data-t="ment-2-quote">"Su trabajo en cauchos de alto rendimiento nos abrió la perspectiva internacional y nos enseñó a plantear preguntas con ambición científica real, conectando la ciencia básica con el impacto tecnológico."</div>
           <div style="margin-top:10px;"><a href="https://orcid.org/0000-0002-2425-4000" target="_blank" style="font-size:11px;color:#7B2D3E;display:inline-flex;align-items:center;gap:4px;"><i class="ti ti-brand-orcid" style="font-size:12px"></i> ORCID</a></div>
         </div>
 
         <div style="background:var(--bg);border:1px solid var(--border);border-left:3px solid #7B2D3E;border-radius:6px;padding:20px;">
           <div style="font-size:14px;font-weight:500;color:var(--text);margin-bottom:2px;">Prof. Dr. Ángel María Alegría Loinaz</div>
-          <div style="font-size:11px;color:#7B2D3E;margin-bottom:3px;font-weight:500;">CFM-CSIC/UPV·EHU, San Sebastián, España</div>
-          <div style="font-size:11px;color:var(--hint);margin-bottom:10px;">Centro de Física de Materiales · Catedrático · Dpto. Polímeros y Materiales Avanzados</div>
+          <div style="font-size:11px;color:#7B2D3E;margin-bottom:3px;font-weight:500;" data-t="ment-3-inst">CFM-CSIC/UPV·EHU, San Sebastián, España</div>
+          <div style="font-size:11px;color:var(--hint);margin-bottom:10px;" data-t="ment-3-dept">Centro de Física de Materiales · Catedrático · Dpto. Polímeros y Materiales Avanzados</div>
           <div style="font-size:10px;color:var(--hint);margin-bottom:8px;display:flex;gap:8px;flex-wrap:wrap;">
-            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;">Dinámica molecular</span>
-            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;">Espectroscopía dieléctrica</span>
-            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;">Transición vítrea</span>
+            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;" data-t="ment-3-tag-1">Dinámica molecular</span>
+            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;" data-t="ment-3-tag-2">Espectroscopía dieléctrica</span>
+            <span style="background:#F0ECF0;padding:2px 8px;border-radius:3px;" data-t="ment-3-tag-3">Transición vítrea</span>
           </div>
-          <div style="font-size:12px;color:var(--muted);line-height:1.65;font-style:italic;">"Su dominio de la espectroscopía dieléctrica y la física de polímeros nos enseñó a leer la movilidad molecular donde otros solo ven silencio, elevando nuestras preguntas a una dimensión experimental de verdadera frontera."</div>
+          <div style="font-size:12px;color:var(--muted);line-height:1.65;font-style:italic;" data-t="ment-3-quote">"Su dominio de la espectroscopía dieléctrica y la física de polímeros nos enseñó a leer la movilidad molecular donde otros solo ven silencio, elevando nuestras preguntas a una dimensión experimental de verdadera frontera."</div>
           <div style="margin-top:10px;"><a href="https://orcid.org/0000-0001-6125-8214" target="_blank" style="font-size:11px;color:#7B2D3E;display:inline-flex;align-items:center;gap:4px;"><i class="ti ti-brand-orcid" style="font-size:12px"></i> ORCID</a></div>
         </div>
 
@@ -825,38 +825,38 @@
 
         <div class="team-card">
           <div class="team-top"><div class="av">AB</div>
-          <div><div class="team-name">Allan Bascuñán</div><div class="team-role">Doctorado · Universidad de Concepción</div></div></div>
-          <div class="team-line"><strong>Tesista doctoral en curso</strong></div>
+          <div><div class="team-name">Allan Bascuñán</div><div class="team-role" data-t="stu-phd">Doctorado · Universidad de Concepción</div></div></div>
+          <div class="team-line"><strong data-t="stu-phd-status">Tesista doctoral en curso</strong></div>
         </div>
 
         <div class="team-card">
           <div class="team-top"><div class="av">HH</div>
-          <div><div class="team-name">Héctor Hernández</div><div class="team-role">Doctorado · Universidad de Concepción</div></div></div>
-          <div class="team-line"><strong>Tesista doctoral en curso</strong></div>
+          <div><div class="team-name">Héctor Hernández</div><div class="team-role" data-t="stu-phd">Doctorado · Universidad de Concepción</div></div></div>
+          <div class="team-line"><strong data-t="stu-phd-status">Tesista doctoral en curso</strong></div>
         </div>
 
         <div class="team-card">
           <div class="team-top"><div class="av">CG</div>
-          <div><div class="team-name">Constanza Goubet</div><div class="team-role">Pregrado · Universidad de Concepción</div></div></div>
-          <div class="team-line"><strong>Memoria de título en curso</strong></div>
+          <div><div class="team-name">Constanza Goubet</div><div class="team-role" data-t="stu-ug">Pregrado · Universidad de Concepción</div></div></div>
+          <div class="team-line"><strong data-t="stu-ug-status">Memoria de título en curso</strong></div>
         </div>
 
         <div class="team-card">
           <div class="team-top"><div class="av">MV</div>
-          <div><div class="team-name">Monserrat Valderrama</div><div class="team-role">Practicante · Universidad de Concepción</div></div></div>
-          <div class="team-line"><strong>Práctica profesional en curso</strong></div>
+          <div><div class="team-name">Monserrat Valderrama</div><div class="team-role" data-t="stu-intern">Practicante · Universidad de Concepción</div></div></div>
+          <div class="team-line"><strong data-t="stu-intern-status">Práctica profesional en curso</strong></div>
         </div>
 
         <div class="team-card">
           <div class="team-top"><div class="av">FB</div>
-          <div><div class="team-name">Franz Bauer</div><div class="team-role">Master · Univ. de Ciencias Aplicadas de Dresden</div></div></div>
-          <div class="team-line"><strong>Tesis de máster en curso</strong></div>
+          <div><div class="team-name">Franz Bauer</div><div class="team-role" data-t="stu-msc">Master · Univ. de Ciencias Aplicadas de Dresden</div></div></div>
+          <div class="team-line"><strong data-t="stu-msc-status">Tesis de máster en curso</strong></div>
         </div>
 
         <div class="team-card">
           <div class="team-top"><div class="av">TM</div>
-          <div><div class="team-name">Tide Miestrasch</div><div class="team-role">Master · Univ. de Ciencias Aplicadas de Dresden</div></div></div>
-          <div class="team-line"><strong>Tesis de máster en curso</strong></div>
+          <div><div class="team-name">Tide Miestrasch</div><div class="team-role" data-t="stu-msc">Master · Univ. de Ciencias Aplicadas de Dresden</div></div></div>
+          <div class="team-line"><strong data-t="stu-msc-status">Tesis de máster en curso</strong></div>
         </div>
 
       </div>
@@ -873,23 +873,23 @@
           <div style="font-size:10px;font-weight:600;color:var(--g);background:var(--gl);padding:3px 9px;border-radius:3px;white-space:nowrap;letter-spacing:0.06em;">Dr.</div>
           <div style="flex:1;">
             <div style="font-size:13px;font-weight:500;color:var(--text);">Santiago Maldonado Magnere</div>
-            <div style="font-size:12px;color:var(--muted);">Doctorado en Química · Universidad de Chile · 2024</div>
+            <div style="font-size:12px;color:var(--muted);" data-t="alum-phd-uch-2024">Doctorado en Química · Universidad de Chile · 2024</div>
           </div>
         </div>
 
         <div style="background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:14px 18px;display:flex;align-items:center;gap:16px;">
-          <div style="font-size:10px;font-weight:600;color:var(--g);background:var(--gl);padding:3px 9px;border-radius:3px;white-space:nowrap;letter-spacing:0.06em;">Mg.</div>
+          <div style="font-size:10px;font-weight:600;color:var(--g);background:var(--gl);padding:3px 9px;border-radius:3px;white-space:nowrap;letter-spacing:0.06em;" data-t="badge-mg">Mg.</div>
           <div style="flex:1;">
             <div style="font-size:13px;font-weight:500;color:var(--text);">Ernesto Águila Toledo</div>
-            <div style="font-size:12px;color:var(--muted);">Magíster en Química · Universidad de Chile · 2023</div>
+            <div style="font-size:12px;color:var(--muted);" data-t="alum-msc-uch-2023">Magíster en Química · Universidad de Chile · 2023</div>
           </div>
         </div>
 
         <div style="background:var(--bg);border:1px solid var(--border);border-radius:6px;padding:14px 18px;display:flex;align-items:center;gap:16px;">
-          <div style="font-size:10px;font-weight:600;color:var(--g);background:var(--gl);padding:3px 9px;border-radius:3px;white-space:nowrap;letter-spacing:0.06em;">Pregrado</div>
+          <div style="font-size:10px;font-weight:600;color:var(--g);background:var(--gl);padding:3px 9px;border-radius:3px;white-space:nowrap;letter-spacing:0.06em;" data-t="badge-pregrado">Pregrado</div>
           <div style="flex:1;">
             <div style="font-size:13px;font-weight:500;color:var(--text);">Natacha Rosales</div>
-            <div style="font-size:12px;color:var(--muted);">Memoria de título · Universidad de Concepción</div>
+            <div style="font-size:12px;color:var(--muted);" data-t="alum-ug">Memoria de título · Universidad de Concepción</div>
           </div>
         </div>
 
@@ -930,10 +930,10 @@
   <div class="infra-wrap">
     <div class="sec-header"><span class="section-label" id="t-label-infra">Infraestructura y equipamiento clave</span></div>
     <div class="infra-grid">
-      <div class="infra-item"><div class="infra-icon"><i class="ti ti-wave-sine"></i></div><div class="infra-name">Espectrómetro BDS 50</div><div class="infra-desc">Espectroscopía dieléctrica/impedancia de baja frecuencia (FONDEQUIP 2025)</div></div>
-      <div class="infra-item"><div class="infra-icon"><i class="ti ti-chart-line"></i></div><div class="infra-name">Analizador dinámico mecánico</div><div class="infra-desc">DMA para caracterización viscoelástica de compositos (FONDEQUIP 2023)</div></div>
-      <div class="infra-item"><div class="infra-icon"><i class="ti ti-temperature"></i></div><div class="infra-name">DSC / TGA</div><div class="infra-desc">Análisis térmico diferencial y termogravimetría de materiales poliméricos</div></div>
-      <div class="infra-item"><div class="infra-icon"><i class="ti ti-zoom-scan"></i></div><div class="infra-name">Espectroscopía FTIR / Raman</div><div class="infra-desc">Caracterización estructural de polímeros, compositos y nanomateriales</div></div>
+      <div class="infra-item"><div class="infra-icon"><i class="ti ti-wave-sine"></i></div><div class="infra-name" data-t="infra-1-name">Espectrómetro BDS 50</div><div class="infra-desc" data-t="infra-1-desc">Espectroscopía dieléctrica/impedancia de baja frecuencia (FONDEQUIP 2025)</div></div>
+      <div class="infra-item"><div class="infra-icon"><i class="ti ti-chart-line"></i></div><div class="infra-name" data-t="infra-2-name">Analizador dinámico mecánico</div><div class="infra-desc" data-t="infra-2-desc">DMA para caracterización viscoelástica de compositos (FONDEQUIP 2023)</div></div>
+      <div class="infra-item"><div class="infra-icon"><i class="ti ti-temperature"></i></div><div class="infra-name">DSC / TGA</div><div class="infra-desc" data-t="infra-3-desc">Análisis térmico diferencial y termogravimetría de materiales poliméricos</div></div>
+      <div class="infra-item"><div class="infra-icon"><i class="ti ti-zoom-scan"></i></div><div class="infra-name" data-t="infra-4-name">Espectroscopía FTIR / Raman</div><div class="infra-desc" data-t="infra-4-desc">Caracterización estructural de polímeros, compositos y nanomateriales</div></div>
     </div>
   </div>
 
@@ -952,10 +952,10 @@
       </div>
       <p class="footer-desc">Universidad de Concepción, Chile</p>
     </div>
-    <div><div class="footer-col-title">Secciones</div><span class="footer-link" onclick="show('inicio')">Inicio</span><span class="footer-link" onclick="show('investigacion')">Investigación</span><span class="footer-link" onclick="show('datos')">Resultados & datos</span></div>
-    <div><div class="footer-col-title">Contacto</div><div class="footer-contact-item"><i class="ti ti-mail"></i>hector.aguilar@udec.cl</div><div class="footer-contact-item"><i class="ti ti-brand-orcid"></i>ORCID: 0000-0002-5927-9494</div></div>
+    <div><div class="footer-col-title" data-t="footer-secciones">Secciones</div><span class="footer-link" onclick="show('inicio')" data-t="nav-inicio">Inicio</span><span class="footer-link" onclick="show('investigacion')" data-t="nav-investigacion">Investigación</span><span class="footer-link" onclick="show('datos')" data-t="nav-datos">Resultados & datos</span></div>
+    <div><div class="footer-col-title" data-t="nav-contacto">Contacto</div><div class="footer-contact-item"><i class="ti ti-mail"></i>hector.aguilar@udec.cl</div><div class="footer-contact-item"><i class="ti ti-brand-orcid"></i>ORCID: 0000-0002-5927-9494</div></div>
   </div>
-  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group — Universidad de Concepción</span><span class="footer-bottom-l">Ciencia abierta · Datos FAIR</span></div>
+  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group — Universidad de Concepción</span><span class="footer-bottom-l" data-t="footer-fair-short">Ciencia abierta · Datos FAIR</span></div>
 </section>
 
 <!-- ═══════ INVESTIGACIÓN ═══════ -->
@@ -976,7 +976,7 @@
       <div class="pub-item">
         <div class="pub-year">2026</div>
         <div>
-          <div class="pub-area">Fluoroelastómeros · Bi₂O₃ · Blindaje gamma · Espectroscopía dieléctrica</div>
+          <div class="pub-area" data-t="pub-area-1">Fluoroelastómeros · Bi₂O₃ · Blindaje gamma · Espectroscopía dieléctrica</div>
           <div class="pub-title">FKM/Bi₂O₃ nanocomposites for flexible gamma-ray shielding: polymer–filler interfacial interactions and chain immobilisation as the origin of multifunctional performance</div>
           <div class="pub-authors">Aguilar-Bolados H., Magnere-Maldonado S., Molina F., Bascuñan-Heredia A., Dahrouch M., Hernández Santana M., Alegría A.</div>
           <div class="pub-journal">Polymer, vol. 364, 130671, 2026</div>
@@ -987,7 +987,7 @@
       <div class="pub-item">
         <div class="pub-year">2026</div>
         <div>
-          <div class="pub-area">Polímeros fluorescentes · Hidrogeles</div>
+          <div class="pub-area" data-t="pub-area-2">Polímeros fluorescentes · Hidrogeles</div>
           <div class="pub-title">Functionalized crosslinked polyesters incorporating fatty, coumarin, and PEG units: an attractive approach to the fluorescent hydrogels preparation</div>
           <div class="pub-authors">Aguilar-Bolados H. et al.</div>
           <div class="pub-journal">European Polymer Journal, vol. 243, 2026</div>
@@ -998,7 +998,7 @@
       <div class="pub-item">
         <div class="pub-year">2026</div>
         <div>
-          <div class="pub-area">Fluoroelastómeros · Blindaje de radiación</div>
+          <div class="pub-area" data-t="pub-area-3">Fluoroelastómeros · Blindaje de radiación</div>
           <div class="pub-title">Enhanced mechanical performance of fluoroelastomer composites with boron–gadolinium-based fillers for cutting-edge applications</div>
           <div class="pub-authors">Aguilar-Bolados H. et al.</div>
           <div class="pub-journal">Polymers, 18(1), 2026</div>
@@ -1009,18 +1009,18 @@
       <div class="pub-item">
         <div class="pub-year">2025</div>
         <div>
-          <div class="pub-area">Caucho natural · Materiales lignocelulósicos</div>
+          <div class="pub-area" data-t="pub-area-4">Caucho natural · Materiales lignocelulósicos</div>
           <div class="pub-title">In situ silanization of ligno-cellulosic microfibers derived from industrial waste to enhance mechanical properties of natural rubber compounds</div>
           <div class="pub-authors">Aguilar-Bolados H. et al.</div>
           <div class="pub-journal">Polysaccharides, 6(3), 2025</div>
-          <div class="pub-tags"><span class="pub-tag">Emergente</span></div>
+          <div class="pub-tags"><span class="pub-tag" data-t="pub-tag-emergente">Emergente</span></div>
           <a class="pub-doi" href="https://doi.org/10.3390/polysaccharides6030070" target="_blank"><i class="ti ti-external-link" style="font-size:11px"></i> doi:10.3390/polysaccharides6030070</a>
         </div>
       </div>
       <div class="pub-item">
         <div class="pub-year">2025</div>
         <div>
-          <div class="pub-area">Poliuretano · Lantánidos luminiscentes</div>
+          <div class="pub-area" data-t="pub-area-5">Poliuretano · Lantánidos luminiscentes</div>
           <div class="pub-title">Optimizing the Eu³⁺ concentration in novel Eu-doped thermoplastic polyurethane films for the development of highly emissive red flexible material</div>
           <div class="pub-authors">Aguilar-Bolados H. et al.</div>
           <div class="pub-journal">European Journal of Inorganic Chemistry, 28(25), 2025</div>
@@ -1031,7 +1031,7 @@
       <div class="pub-item">
         <div class="pub-year">2025</div>
         <div>
-          <div class="pub-area">Fluoroelastómeros · Nanoplaquetas de grafeno</div>
+          <div class="pub-area" data-t="pub-area-6">Fluoroelastómeros · Nanoplaquetas de grafeno</div>
           <div class="pub-title">Understanding the effect of graphene nanoplatelet size on the mechanical and thermal properties of fluoroelastomer-based composites</div>
           <div class="pub-authors">Aguilar-Bolados H. et al.</div>
           <div class="pub-journal">Polymers, 17(18), 2025</div>
@@ -1042,7 +1042,7 @@
       <div class="pub-item">
         <div class="pub-year">2024</div>
         <div>
-          <div class="pub-area">Caucho natural · Eucalyptus nitens · Antimicrobiano</div>
+          <div class="pub-area" data-t="pub-area-7">Caucho natural · Eucalyptus nitens · Antimicrobiano</div>
           <div class="pub-title">Composites based on Eucalyptus nitens leaves and natural rubber as a valuable alternative for the development of elastomeric materials with low microbiological impact</div>
           <div class="pub-authors">Aguilar-Bolados H., Rosales N., Dahrouch M., Becerra J., Pérez C.</div>
           <div class="pub-journal">Polymers, 16(15), 2024</div>
@@ -1053,7 +1053,7 @@
       <div class="pub-item">
         <div class="pub-year">2024</div>
         <div>
-          <div class="pub-area">EPDM · Bi₂O₃ · Blindaje gamma</div>
+          <div class="pub-area" data-t="pub-area-8">EPDM · Bi₂O₃ · Blindaje gamma</div>
           <div class="pub-title">Design and study of novel composites based on EPDM rubber containing bismuth(III) oxide and graphene nanoplatelets for gamma radiation shielding</div>
           <div class="pub-authors">Aguilar-Bolados H. et al.</div>
           <div class="pub-journal">Polymers, 16(5), 2024</div>
@@ -1064,7 +1064,7 @@
       <div class="pub-item">
         <div class="pub-year">2024</div>
         <div>
-          <div class="pub-area">Fluoroelastómero · Grafito · Bi₂O₃ · Blindaje gamma</div>
+          <div class="pub-area" data-t="pub-area-9">Fluoroelastómero · Grafito · Bi₂O₃ · Blindaje gamma</div>
           <div class="pub-title">High performance fluoroelastomer composites filled with graphite and/or bismuth oxide for applications in gamma-ray shielding</div>
           <div class="pub-authors">Aguilar-Bolados H. et al.</div>
           <div class="pub-journal">Polymer Composites, 45(8), 6901–6913, 2024</div>
@@ -1078,39 +1078,39 @@
   <div id="inv-proy" class="inv-panel">
     <div class="proj-grid">
       <div class="proj-card active-proj">
-        <div class="proj-status"><span class="proj-dot"></span>En curso · Investigador principal</div>
+        <div class="proj-status" data-t="proj-status-pi"><span class="proj-dot"></span>En curso · Investigador principal</div>
         <div class="proj-title">Lanthanides-borates-based elastomer nanocomposites using specialty and conventional rubbers as matrices for flexible neutron shielding</div>
-        <div class="proj-body">Desarrollo de nanocompositos elastoméricos flexibles basados en lantánidos y boratos para blindaje de neutrones con aplicación en tecnologías de frontera.</div>
+        <div class="proj-body" data-t="proj-1-body">Desarrollo de nanocompositos elastoméricos flexibles basados en lantánidos y boratos para blindaje de neutrones con aplicación en tecnologías de frontera.</div>
         <div class="proj-meta">
-          <div class="proj-meta-item"><strong>Financiamiento</strong>Fondecyt Regular 1251697</div>
-          <div class="proj-meta-item"><strong>Período</strong>2025–2029</div>
+          <div class="proj-meta-item"><strong data-t="proj-funding">Financiamiento</strong>Fondecyt Regular 1251697</div>
+          <div class="proj-meta-item"><strong data-t="proj-period">Período</strong>2025–2029</div>
         </div>
       </div>
       <div class="proj-card active-proj">
-        <div class="proj-status"><span class="proj-dot"></span>En curso · Co-investigador</div>
+        <div class="proj-status" data-t="proj-status-coi"><span class="proj-dot"></span>En curso · Co-investigador</div>
         <div class="proj-title">Biobased nanocomposite vitrimers: study of dual crosslinking via transamination in vinylogous urethanes and boronate esters</div>
-        <div class="proj-body">Vitrimeros nanocompositos bio-basados con entrecruzamiento dual para mejorar propiedades mecánicas y reciclabilidad.</div>
+        <div class="proj-body" data-t="proj-2-body">Vitrimeros nanocompositos bio-basados con entrecruzamiento dual para mejorar propiedades mecánicas y reciclabilidad.</div>
         <div class="proj-meta">
-          <div class="proj-meta-item"><strong>Financiamiento</strong>Fondecyt Regular 1252146</div>
-          <div class="proj-meta-item"><strong>Período</strong>2025–2029</div>
+          <div class="proj-meta-item"><strong data-t="proj-funding">Financiamiento</strong>Fondecyt Regular 1252146</div>
+          <div class="proj-meta-item"><strong data-t="proj-period">Período</strong>2025–2029</div>
         </div>
       </div>
       <div class="proj-card active-proj">
-        <div class="proj-status"><span class="proj-dot"></span>En curso · Investigador principal</div>
-        <div class="proj-title">Adquisición del espectrómetro BDS 50 para reducir brechas tecnológicas y garantizar acceso nacional a espectroscopías de baja frecuencia</div>
-        <div class="proj-body">Incorporación de equipamiento de punta para espectroscopía dieléctrica de acceso nacional en la Universidad de Concepción.</div>
+        <div class="proj-status" data-t="proj-status-pi"><span class="proj-dot"></span>En curso · Investigador principal</div>
+        <div class="proj-title" data-t="proj-3-title">Adquisición del espectrómetro BDS 50 para reducir brechas tecnológicas y garantizar acceso nacional a espectroscopías de baja frecuencia</div>
+        <div class="proj-body" data-t="proj-3-body">Incorporación de equipamiento de punta para espectroscopía dieléctrica de acceso nacional en la Universidad de Concepción.</div>
         <div class="proj-meta">
-          <div class="proj-meta-item"><strong>Financiamiento</strong>FONDEQUIP EQM250110</div>
-          <div class="proj-meta-item"><strong>Período</strong>2025–2030</div>
+          <div class="proj-meta-item"><strong data-t="proj-funding">Financiamiento</strong>FONDEQUIP EQM250110</div>
+          <div class="proj-meta-item"><strong data-t="proj-period">Período</strong>2025–2030</div>
         </div>
       </div>
       <div class="proj-card active-proj">
-        <div class="proj-status"><span class="proj-dot"></span>En curso · Investigador principal</div>
+        <div class="proj-status" data-t="proj-status-pi"><span class="proj-dot"></span>En curso · Investigador principal</div>
         <div class="proj-title">Development of flexible materials for shielding and moderation of neutron radiation potentially applied to leading edge technologies</div>
-        <div class="proj-body">Desarrollo de materiales flexibles para blindaje y moderación de radiación de neutrones.</div>
+        <div class="proj-body" data-t="proj-4-body">Desarrollo de materiales flexibles para blindaje y moderación de radiación de neutrones.</div>
         <div class="proj-meta">
-          <div class="proj-meta-item"><strong>Financiamiento</strong>VRID UdeC 2024001180INV</div>
-          <div class="proj-meta-item"><strong>Período</strong>2024–2026</div>
+          <div class="proj-meta-item"><strong data-t="proj-funding">Financiamiento</strong>VRID UdeC 2024001180INV</div>
+          <div class="proj-meta-item"><strong data-t="proj-period">Período</strong>2024–2026</div>
         </div>
       </div>
     </div>
@@ -1162,7 +1162,7 @@
           <div style="display:flex;gap:8px;">
             <a href="https://www.linkedin.com/sharing/share-offsite/?url=https://a2p2nano.com" target="_blank" style="font-size:11px;padding:6px 14px;border-radius:4px;background:var(--g);color:#fff;display:inline-flex;align-items:center;gap:5px;"><i class="ti ti-brand-linkedin" style="font-size:13px"></i> LinkedIn</a>
             <a href="https://twitter.com/intent/tweet?text=New+paper+from+A%C2%B2P%C2%B2%C2%B7Nano+Group%3A+FKM%2FBi%E2%82%82O%E2%82%83+nanocomposites+for+flexible+gamma-ray+shielding.+Check+our+research+story+at+https%3A%2F%2Fa2p2nano.com" target="_blank" style="font-size:11px;padding:6px 14px;border-radius:4px;background:#000;color:#fff;display:inline-flex;align-items:center;gap:5px;"><i class="ti ti-brand-x" style="font-size:13px"></i> X</a>
-            <a href="https://www.instagram.com/" target="_blank" onclick="navigator.clipboard.writeText('FKM/Bi₂O₃ nanocomposites for flexible gamma-ray shielding — new research story from A²P²·Nano Group 🔬 https://a2p2nano.com #polymers #nanocomposites #radiationshielding #openscience');alert('Texto copiado — pégalo en tu post de Instagram');" style="font-size:11px;padding:6px 14px;border-radius:4px;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;display:inline-flex;align-items:center;gap:5px;cursor:pointer;"><i class="ti ti-brand-instagram" style="font-size:13px"></i> Instagram</a>
+            <a href="https://www.instagram.com/" target="_blank" onclick="navigator.clipboard.writeText('FKM/Bi₂O₃ nanocomposites for flexible gamma-ray shielding — new research story from A²P²·Nano Group 🔬 https://a2p2nano.com #polymers #nanocomposites #radiationshielding #openscience');alert(translations['ig-copied'][currentLang]);" style="font-size:11px;padding:6px 14px;border-radius:4px;background:linear-gradient(45deg,#f09433,#e6683c,#dc2743,#cc2366,#bc1888);color:#fff;display:inline-flex;align-items:center;gap:5px;cursor:pointer;"><i class="ti ti-brand-instagram" style="font-size:13px"></i> Instagram</a>
           </div>
         </div>
 
@@ -1176,38 +1176,38 @@
       <div class="thesis-item">
         <div class="thesis-badge">Dr.</div>
         <div>
-          <div class="thesis-level">Doctorado en Química · Universidad de Chile · 2024</div>
+          <div class="thesis-level" data-t="alum-phd-uch-2024">Doctorado en Química · Universidad de Chile · 2024</div>
           <div class="thesis-title">Desarrollo de nanocompósitos basados en un fluoroelastómero-materiales grafíticos-nanopartículas de Bi₂O₃ para su posible aplicación como materiales de protección contra la radiación de alta energía</div>
-          <div class="thesis-meta">Autor: <strong>Maldonado Magnere, Santiago Ignacio</strong><br>Prof. guía: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban</div>
-          <span class="thesis-status status-done"><i class="ti ti-check" style="font-size:11px"></i> Defendida 2024</span>
+          <div class="thesis-meta" data-t="thesis-1-meta">Autor: <strong>Maldonado Magnere, Santiago Ignacio</strong><br>Prof. guía: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban</div>
+          <span class="thesis-status status-done" data-t="thesis-def-2024"><i class="ti ti-check" style="font-size:11px"></i> Defendida 2024</span>
         </div>
       </div>
       <div class="thesis-item">
         <div class="thesis-badge">Dr.</div>
         <div>
-          <div class="thesis-level">Doctorado en Química · Universidad de Chile · 2023</div>
+          <div class="thesis-level" data-t="thesis-phd-uch-2023">Doctorado en Química · Universidad de Chile · 2023</div>
           <div class="thesis-title">Compósitos laminares en base de fibra de carbono y una poliéterimida: estudio de la influencia de incorporar un material híbrido de grafeno sobre sus propiedades eléctricas y mecánicas</div>
-          <div class="thesis-meta">Autor: <strong>Cuenca Bracamonte, Quimberly Dayana</strong><br>Prof. guía: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban</div>
-          <span class="thesis-status status-done"><i class="ti ti-check" style="font-size:11px"></i> Defendida 2023</span>
+          <div class="thesis-meta" data-t="thesis-2-meta">Autor: <strong>Cuenca Bracamonte, Quimberly Dayana</strong><br>Prof. guía: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban</div>
+          <span class="thesis-status status-done" data-t="thesis-def-2023"><i class="ti ti-check" style="font-size:11px"></i> Defendida 2023</span>
         </div>
       </div>
       <div class="thesis-item">
-        <div class="thesis-badge">Mg.</div>
+        <div class="thesis-badge" data-t="badge-mg">Mg.</div>
         <div>
-          <div class="thesis-level">Magíster en Química · Universidad de Chile · 2023</div>
+          <div class="thesis-level" data-t="alum-msc-uch-2023">Magíster en Química · Universidad de Chile · 2023</div>
           <div class="thesis-title">Desarrollo de nanocompósitos de elastómero de fluorosilicona y óxido de grafeno funcionalizado</div>
-          <div class="thesis-meta">Autor: <strong>Águila Toledo, Ernesto Felipe</strong><br>Prof. guía: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban</div>
-          <span class="thesis-status status-done"><i class="ti ti-check" style="font-size:11px"></i> Defendida abril 2023</span>
+          <div class="thesis-meta" data-t="thesis-3-meta">Autor: <strong>Águila Toledo, Ernesto Felipe</strong><br>Prof. guía: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban</div>
+          <span class="thesis-status status-done" data-t="thesis-def-abr-2023"><i class="ti ti-check" style="font-size:11px"></i> Defendida abril 2023</span>
         </div>
       </div>
       <div class="thesis-item">
-        <div class="thesis-badge">Mg.</div>
+        <div class="thesis-badge" data-t="badge-mg">Mg.</div>
         <div>
-          <div class="thesis-level">Magíster en Ciencias con Mención en Química · Universidad de Concepción · 2023</div>
+          <div class="thesis-level" data-t="thesis-msc-udec-2023">Magíster en Ciencias con Mención en Química · Universidad de Concepción · 2023</div>
           <div class="thesis-title">Obtención de compuestos de caucho de etileno-propileno-dieno con contenido de grafeno y óxido de bismuto(III): estudio de propiedades físicas y mecánicas</div>
-          <div class="thesis-meta">Autor: <strong>Álvarez Cortez, Gabriela</strong><br>Prof. guía: Aguilar Bolados, Héctor Esteban</div>
-          <a href="http://repositorio.udec.cl/jspui/handle/11594/12037" target="_blank" style="font-size:11px;color:var(--g);display:inline-flex;align-items:center;gap:4px;margin-top:6px;"><i class="ti ti-external-link" style="font-size:11px"></i> Repositorio UdeC</a>
-          <span class="thesis-status status-done" style="margin-left:8px"><i class="ti ti-check" style="font-size:11px"></i> Defendida 2023</span>
+          <div class="thesis-meta" data-t="thesis-4-meta">Autor: <strong>Álvarez Cortez, Gabriela</strong><br>Prof. guía: Aguilar Bolados, Héctor Esteban</div>
+          <a href="http://repositorio.udec.cl/jspui/handle/11594/12037" target="_blank" style="font-size:11px;color:var(--g);display:inline-flex;align-items:center;gap:4px;margin-top:6px;" data-t="link-repo-udec"><i class="ti ti-external-link" style="font-size:11px"></i> Repositorio UdeC</a>
+          <span class="thesis-status status-done" style="margin-left:8px" data-t="thesis-def-2023"><i class="ti ti-check" style="font-size:11px"></i> Defendida 2023</span>
         </div>
       </div>
 
@@ -1230,10 +1230,10 @@
       </div>
       <p class="footer-desc">Universidad de Concepción, Chile</p>
     </div>
-    <div><div class="footer-col-title">Secciones</div><span class="footer-link" onclick="show('inicio')">Inicio</span><span class="footer-link" onclick="show('quienes')">Quiénes somos</span><span class="footer-link" onclick="show('vinculacion')">Vinculación</span><span class="footer-link" onclick="show('datos')">Resultados & datos</span></div>
-    <div><div class="footer-col-title">Contacto</div><div class="footer-contact-item"><i class="ti ti-mail"></i>hector.aguilar@udec.cl</div><div class="footer-contact-item"><i class="ti ti-brand-orcid"></i>ORCID: 0000-0002-5927-9494</div></div>
+    <div><div class="footer-col-title" data-t="footer-secciones">Secciones</div><span class="footer-link" onclick="show('inicio')" data-t="nav-inicio">Inicio</span><span class="footer-link" onclick="show('quienes')" data-t="nav-quienes">Quiénes somos</span><span class="footer-link" onclick="show('vinculacion')" data-t="nav-vinculacion">Vinculación</span><span class="footer-link" onclick="show('datos')" data-t="nav-datos">Resultados & datos</span></div>
+    <div><div class="footer-col-title" data-t="nav-contacto">Contacto</div><div class="footer-contact-item"><i class="ti ti-mail"></i>hector.aguilar@udec.cl</div><div class="footer-contact-item"><i class="ti ti-brand-orcid"></i>ORCID: 0000-0002-5927-9494</div></div>
   </div>
-  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group</span><span class="footer-bottom-l">Ciencia abierta · Datos FAIR</span></div>
+  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group</span><span class="footer-bottom-l" data-t="footer-fair-short">Ciencia abierta · Datos FAIR</span></div>
 </section>
 
 <!-- ═══════ VINCULACIÓN ═══════ -->
@@ -1250,11 +1250,11 @@
     <div>
       <div style="margin-bottom:14px"><span class="section-label" id="t-label-collabs">Colaboraciones activas</span></div>
       <div class="collab-grid">
-        <div class="collab-card"><div class="collab-type">Nacional</div><div class="collab-name">Universidad de Chile</div><div class="collab-country">Santiago, Chile</div></div>
-        <div class="collab-card"><div class="collab-type">Nacional</div><div class="collab-name">Comisión Chilena de Energía Nuclear</div><div class="collab-country">CChEN · Santiago, Chile</div></div>
-        <div class="collab-card"><div class="collab-type">Internacional</div><div class="collab-name">Universidad del País Vasco</div><div class="collab-country">UPV/EHU · San Sebastián, España</div></div>
-        <div class="collab-card"><div class="collab-type">Internacional</div><div class="collab-name">ICTP-CSIC</div><div class="collab-country">Instituto de Ciencia y Tecnología de Polímeros · Madrid, España</div></div>
-        <div class="collab-card"><div class="collab-type">Internacional</div><div class="collab-name">CICY</div><div class="collab-country">Centro de Investigación Científica de Yucatán · México</div></div>
+        <div class="collab-card"><div class="collab-type" data-t="collab-nacional">Nacional</div><div class="collab-name">Universidad de Chile</div><div class="collab-country">Santiago, Chile</div></div>
+        <div class="collab-card"><div class="collab-type" data-t="collab-nacional">Nacional</div><div class="collab-name">Comisión Chilena de Energía Nuclear</div><div class="collab-country">CChEN · Santiago, Chile</div></div>
+        <div class="collab-card"><div class="collab-type" data-t="collab-internacional">Internacional</div><div class="collab-name">Universidad del País Vasco</div><div class="collab-country" data-t="collab-upv-loc">UPV/EHU · San Sebastián, España</div></div>
+        <div class="collab-card"><div class="collab-type" data-t="collab-internacional">Internacional</div><div class="collab-name">ICTP-CSIC</div><div class="collab-country" data-t="collab-ictp-loc">Instituto de Ciencia y Tecnología de Polímeros · Madrid, España</div></div>
+        <div class="collab-card"><div class="collab-type" data-t="collab-internacional">Internacional</div><div class="collab-name">CICY</div><div class="collab-country" data-t="collab-cicy-loc">Centro de Investigación Científica de Yucatán · México</div></div>
       </div>
     </div>
   </div>
@@ -1265,29 +1265,29 @@
         <div class="activity-icon"><i class="ti ti-users"></i></div>
         <div style="flex:1;">
           <div class="activity-title">
-            <a href="/vinculacion/workshop-2025/" style="color:var(--text);text-decoration:none;">Primer Workshop "Cultivando la Ciencia de Frontera en Polímeros"</a>
+            <a href="/vinculacion/workshop-2025/" style="color:var(--text);text-decoration:none;" data-t="act-ws-title">Primer Workshop "Cultivando la Ciencia de Frontera en Polímeros"</a>
           </div>
-          <div class="activity-desc">
+          <div class="activity-desc" data-t="act-ws-desc">
             Workshop científico abierto organizado por el A²P²·Nano Group en el Auditorio Juan Perelló, FCQ-UdeC. Participaron investigadores en formación y el Dr. Francis Avilés Cetina (CICY, México) como expositor internacional invitado. Financiado por FONDECYT Regular N.º 1251697.
           </div>
           <div style="margin-top:8px;">
-            <a href="/vinculacion/workshop-2025/" style="font-size:12px;color:var(--g);font-weight:500;">Ver página del evento →</a>
+            <a href="/vinculacion/workshop-2025/" style="font-size:12px;color:var(--g);font-weight:500;" data-t="act-ws-link">Ver página del evento →</a>
           </div>
         </div>
-        <div class="activity-date">20 nov. 2025</div>
+        <div class="activity-date" data-t="act-ws-date">20 nov. 2025</div>
       </div>
 
       <div class="activity-item" style="border-left:3px solid var(--g);">
         <div class="activity-icon"><i class="ti ti-presentation"></i></div>
         <div style="flex:1;">
           <div class="activity-title">
-            <a href="/vinculacion/ponencias/" style="color:var(--text);text-decoration:none;">Ponencias en congresos científicos</a>
+            <a href="/vinculacion/ponencias/" style="color:var(--text);text-decoration:none;" data-t="act-pon-title">Ponencias en congresos científicos</a>
           </div>
-          <div class="activity-desc">
+          <div class="activity-desc" data-t="act-pon-desc">
             Presentaciones de resultados de investigación en congresos nacionales e internacionales, incluyendo el XVIII Simposio Latinoamericano de Polímeros (SLAP 2024, Puerto Varas) y las XVII Jornadas Latinoamericanas de Tecnología del Caucho (Lima, 2023).
           </div>
           <div style="margin-top:8px;">
-            <a href="/vinculacion/ponencias/" style="font-size:12px;color:var(--g);font-weight:500;">Ver historial de ponencias →</a>
+            <a href="/vinculacion/ponencias/" style="font-size:12px;color:var(--g);font-weight:500;" data-t="act-pon-link">Ver historial de ponencias →</a>
           </div>
         </div>
         <div class="activity-date">2023–2024</div>
@@ -1297,13 +1297,13 @@
         <div class="activity-icon"><i class="ti ti-school"></i></div>
         <div style="flex:1;">
           <div class="activity-title">
-            <a href="/vinculacion/colaboracion/" style="color:var(--text);text-decoration:none;">Colaboración académica y formación</a>
+            <a href="/vinculacion/colaboracion/" style="color:var(--text);text-decoration:none;" data-t="act-col-title">Colaboración académica y formación</a>
           </div>
-          <div class="activity-desc">
+          <div class="activity-desc" data-t="act-col-desc">
             Estadías de investigación en ICTP-CSIC Madrid (2023, 2025), charlas de difusión en Colombia, supervisión de 4 prácticas y pasantías, y evaluación externa en la Universidad de Chile.
           </div>
           <div style="margin-top:8px;">
-            <a href="/vinculacion/colaboracion/" style="font-size:12px;color:var(--g);font-weight:500;">Ver registro completo →</a>
+            <a href="/vinculacion/colaboracion/" style="font-size:12px;color:var(--g);font-weight:500;" data-t="act-link-full">Ver registro completo →</a>
           </div>
         </div>
         <div class="activity-date">2023–2026</div>
@@ -1313,13 +1313,13 @@
         <div class="activity-icon"><i class="ti ti-flask"></i></div>
         <div style="flex:1;">
           <div class="activity-title">
-            <a href="/vinculacion/nexo/" style="color:var(--text);text-decoration:none;">Programa NEXO-FCQ · Laboratorio "Síntesis de Nylon"</a>
+            <a href="/vinculacion/nexo/" style="color:var(--text);text-decoration:none;" data-t="act-nexo-title">Programa NEXO-FCQ · Laboratorio "Síntesis de Nylon"</a>
           </div>
-          <div class="activity-desc">
+          <div class="activity-desc" data-t="act-nexo-desc">
             Experiencias de laboratorio para estudiantes de enseñanza media en el marco del Programa NEXO de la FCQ-UdeC. El Dr. Héctor Aguilar Bolados dirige la síntesis de Nylon 6,6 por polimerización por condensación. 4 visitas realizadas, más de 76 estudiantes participantes (2025–2026).
           </div>
           <div style="margin-top:8px;">
-            <a href="/vinculacion/nexo/" style="font-size:12px;color:var(--g);font-weight:500;">Ver registro de visitas →</a>
+            <a href="/vinculacion/nexo/" style="font-size:12px;color:var(--g);font-weight:500;" data-t="act-nexo-link">Ver registro de visitas →</a>
           </div>
         </div>
         <div class="activity-date">2025–2026</div>
@@ -1329,33 +1329,33 @@
         <div class="activity-icon"><i class="ti ti-files"></i></div>
         <div style="flex:1;">
           <div class="activity-title">
-            <a href="/evidencias/revisiones/" style="color:var(--text);text-decoration:none;">Revisión por pares · Revistas científicas internacionales</a>
+            <a href="/evidencias/revisiones/" style="color:var(--text);text-decoration:none;" data-t="act-rev-title">Revisión por pares · Revistas científicas internacionales</a>
           </div>
-          <div class="activity-desc">
+          <div class="activity-desc" data-t="act-rev-desc">
             Actividad de evaluación de manuscritos para revistas indexadas ISI/Scopus, registrada y verificada en ORCID con sincronización desde Web of Science, ACS, Springer Nature y Wiley. 52 revisiones totales en 14 revistas.
           </div>
           <div style="margin-top:8px;">
-            <a href="/evidencias/revisiones/" style="font-size:12px;color:var(--g);font-weight:500;">Ver registro completo →</a>
+            <a href="/evidencias/revisiones/" style="font-size:12px;color:var(--g);font-weight:500;" data-t="act-link-full">Ver registro completo →</a>
           </div>
         </div>
         <div class="activity-date">2017–2025</div>
       </div>
 
-      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title">Estancia de investigación — ICTP-CSIC, Madrid, España</div><div class="activity-desc">Visita científica al Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), invitado por el Prof. Dr. Miguel Ángel López Manchado. Colaboración científica, planificación de proyectos, tesis e intercambio de estudiantes de postgrado.</div></div><div class="activity-date">14–25 oct. 2025</div></div>
+      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title" data-t="stay-ictp-title">Estancia de investigación — ICTP-CSIC, Madrid, España</div><div class="activity-desc" data-t="stay-ictp-desc">Visita científica al Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), invitado por el Prof. Dr. Miguel Ángel López Manchado. Colaboración científica, planificación de proyectos, tesis e intercambio de estudiantes de postgrado.</div></div><div class="activity-date" data-t="date-oct25">14–25 oct. 2025</div></div>
 
-      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title">Estancia de investigación — HTW Dresden, Alemania</div><div class="activity-desc">Visita científica a la Hochschule für Technik und Wirtschaft Dresden (HTW Dresden), invitado por la Prof. Dr. Kathrin Harre. Actividades de colaboración en el marco del Fondecyt Regular 1251697 y co-supervisión de tesis de máster de Franz Bauer y Tide Miestrasch.</div></div><div class="activity-date">22–26 jun. 2026</div></div>
+      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title" data-t="stay-htw-title">Estancia de investigación — HTW Dresden, Alemania</div><div class="activity-desc" data-t="stay-htw-desc">Visita científica a la Hochschule für Technik und Wirtschaft Dresden (HTW Dresden), invitado por la Prof. Dr. Kathrin Harre. Actividades de colaboración en el marco del Fondecyt Regular 1251697 y co-supervisión de tesis de máster de Franz Bauer y Tide Miestrasch.</div></div><div class="activity-date" data-t="date-jun26">22–26 jun. 2026</div></div>
 
-      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title">Estancia de investigación — UPV/EHU, San Sebastián, España</div><div class="activity-desc">Visita científica al Centro de Física de Materiales (CFM-CSIC/UPV·EHU), invitado por el Prof. Dr. Ángel Alegría. Actividades de caracterización de materiales y colaboración científica en el marco del Fondecyt Regular 1251697.</div></div><div class="activity-date">29 jun. – 3 jul. 2026</div></div>
+      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title" data-t="stay-upv-title">Estancia de investigación — UPV/EHU, San Sebastián, España</div><div class="activity-desc" data-t="stay-upv-desc">Visita científica al Centro de Física de Materiales (CFM-CSIC/UPV·EHU), invitado por el Prof. Dr. Ángel Alegría. Actividades de caracterización de materiales y colaboración científica en el marco del Fondecyt Regular 1251697.</div></div><div class="activity-date" data-t="date-jul26a">29 jun. – 3 jul. 2026</div></div>
 
-      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title">Estancia de investigación — ICTP-CSIC, Madrid, España</div><div class="activity-desc">Visita científica al Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), invitado por el Prof. Dr. Miguel Ángel López Manchado. Caracterización de nanocompositos poliméricos y actividades técnicas conjuntas en el marco del Fondecyt Regular 1251697.</div></div><div class="activity-date">5–10 jul. 2026</div></div>
+      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title" data-t="stay-ictp-title">Estancia de investigación — ICTP-CSIC, Madrid, España</div><div class="activity-desc" data-t="stay-ictp26-desc">Visita científica al Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), invitado por el Prof. Dr. Miguel Ángel López Manchado. Caracterización de nanocompositos poliméricos y actividades técnicas conjuntas en el marco del Fondecyt Regular 1251697.</div></div><div class="activity-date" data-t="date-jul26b">5–10 jul. 2026</div></div>
 
-      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title">Estancia de investigación — ICTP-CSIC, Madrid, España</div><div class="activity-desc">Visita científica al Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), invitado por el Prof. Dr. Miguel Ángel López Manchado. Colaboración científica, planificación de proyectos, tesis e intercambio de estudiantes de postgrado.</div></div><div class="activity-date">02–06 oct. 2023</div></div>
+      <div class="activity-item"><div class="activity-icon"><i class="ti ti-plane"></i></div><div><div class="activity-title" data-t="stay-ictp-title">Estancia de investigación — ICTP-CSIC, Madrid, España</div><div class="activity-desc" data-t="stay-ictp-desc">Visita científica al Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), invitado por el Prof. Dr. Miguel Ángel López Manchado. Colaboración científica, planificación de proyectos, tesis e intercambio de estudiantes de postgrado.</div></div><div class="activity-date" data-t="date-oct23">02–06 oct. 2023</div></div>
 
-      <div class="activity-item"><div class="activity-icon"><i class="ti ti-atom"></i></div><div><div class="activity-title">Curso regional OIEA: Modification of Synthetic Polymers Waste</div><div class="activity-desc">Participación como asistente. Centro Atómico de Ezeiza, CNEA, Buenos Aires, Argentina.</div></div><div class="activity-date">Sep. 2023</div></div>
-      <div class="activity-item"><div class="activity-icon"><i class="ti ti-atom"></i></div><div><div class="activity-title">Curso regional OIEA: Modification of Natural Polymers Waste</div><div class="activity-desc">Participación como asistente. Centro Atómico de Ezeiza, CNEA, Buenos Aires, Argentina.</div></div><div class="activity-date">Dic. 2022</div></div>
+      <div class="activity-item"><div class="activity-icon"><i class="ti ti-atom"></i></div><div><div class="activity-title" data-t="iaea-1-title">Curso regional OIEA: Modification of Synthetic Polymers Waste</div><div class="activity-desc" data-t="iaea-desc">Participación como asistente. Centro Atómico de Ezeiza, CNEA, Buenos Aires, Argentina.</div></div><div class="activity-date" data-t="date-sep23">Sep. 2023</div></div>
+      <div class="activity-item"><div class="activity-icon"><i class="ti ti-atom"></i></div><div><div class="activity-title" data-t="iaea-2-title">Curso regional OIEA: Modification of Natural Polymers Waste</div><div class="activity-desc" data-t="iaea-desc">Participación como asistente. Centro Atómico de Ezeiza, CNEA, Buenos Aires, Argentina.</div></div><div class="activity-date" data-t="date-dic22">Dic. 2022</div></div>
 
-      <div class="activity-item"><div class="activity-icon"><i class="ti ti-certificate"></i></div><div><div class="activity-title">Creación de asignaturas de posgrado</div><div class="activity-desc">"Ciencia y Tecnología de Cauchos y Elastómeros" para Magíster y Doctorado en Química, UdeC. Aprobadas noviembre 2025.</div></div><div class="activity-date">Nov. 2025</div></div>
-      <div class="activity-item"><div class="activity-icon"><i class="ti ti-gavel"></i></div><div><div class="activity-title">Solicitud de patente de invención: modificación química de partículas de madera</div><div class="activity-desc">Solicitud N° 2024-3221 presentada ante el Instituto Nacional de Propiedad Industrial, Chile.</div></div><div class="activity-date">Oct. 2024</div></div>
+      <div class="activity-item"><div class="activity-icon"><i class="ti ti-certificate"></i></div><div><div class="activity-title" data-t="courses-title">Creación de asignaturas de posgrado</div><div class="activity-desc" data-t="courses-desc">"Ciencia y Tecnología de Cauchos y Elastómeros" para Magíster y Doctorado en Química, UdeC. Aprobadas noviembre 2025.</div></div><div class="activity-date" data-t="date-nov25">Nov. 2025</div></div>
+      <div class="activity-item"><div class="activity-icon"><i class="ti ti-gavel"></i></div><div><div class="activity-title" data-t="patent-title">Solicitud de patente de invención: modificación química de partículas de madera</div><div class="activity-desc" data-t="patent-desc">Solicitud N° 2024-3221 presentada ante el Instituto Nacional de Propiedad Industrial, Chile.</div></div><div class="activity-date" data-t="date-oct24">Oct. 2024</div></div>
     </div>
   </div>
   <div class="footer">
@@ -1368,10 +1368,10 @@
           <div style="background:#fff;padding:4px 10px;font-family:var(--serif);font-size:9px;font-style:italic;color:var(--g);text-align:center;">Nano</div>
         </div>
         <span class="footer-name">A²P²·Nano Group</span></div><p class="footer-desc">Universidad de Concepción, Chile</p></div>
-    <div><div class="footer-col-title">Secciones</div><span class="footer-link" onclick="show('inicio')">Inicio</span><span class="footer-link" onclick="show('investigacion')">Investigación</span><span class="footer-link" onclick="show('datos')">Resultados & datos</span></div>
-    <div><div class="footer-col-title">Contacto</div><div class="footer-contact-item"><i class="ti ti-mail"></i>hector.aguilar@udec.cl</div></div>
+    <div><div class="footer-col-title" data-t="footer-secciones">Secciones</div><span class="footer-link" onclick="show('inicio')" data-t="nav-inicio">Inicio</span><span class="footer-link" onclick="show('investigacion')" data-t="nav-investigacion">Investigación</span><span class="footer-link" onclick="show('datos')" data-t="nav-datos">Resultados & datos</span></div>
+    <div><div class="footer-col-title" data-t="nav-contacto">Contacto</div><div class="footer-contact-item"><i class="ti ti-mail"></i>hector.aguilar@udec.cl</div></div>
   </div>
-  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group</span><span class="footer-bottom-l">Ciencia abierta · Datos FAIR</span></div>
+  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group</span><span class="footer-bottom-l" data-t="footer-fair-short">Ciencia abierta · Datos FAIR</span></div>
 </section>
 
 <!-- ═══════ RESULTADOS Y DATOS ═══════ -->
@@ -1388,13 +1388,13 @@
     <div class="sec-header" style="margin-bottom:8px;">
       <span class="section-label" id="t-label-datasets-pub">Datos asociados a publicaciones</span>
     </div>
-    <p style="font-size:13px;color:var(--muted);margin-bottom:20px;font-weight:400;">Conjuntos de datos experimentales vinculados a artículos publicados en revistas ISI/Scopus. Depositados en Zenodo bajo licencia CC-BY 4.0.</p>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:20px;font-weight:400;" data-t="datasets-pub-p">Conjuntos de datos experimentales vinculados a artículos publicados en revistas ISI/Scopus. Depositados en Zenodo bajo licencia CC-BY 4.0.</p>
     <div class="repo-grid">
-      <div class="repo-card"><div class="repo-badge"><i class="ti ti-database" style="font-size:12px"></i> Zenodo</div><div class="repo-title">Datos mecánicos y térmicos: fluoroelastómero/grafito/Bi₂O₃</div><div class="repo-desc">Ensayos mecánicos y térmicos de compositos fluoroelastoméricos para blindaje gamma. Asociado a Polymer Composites 2024.</div><div class="repo-meta"><div class="repo-meta-item"><strong>Formato</strong>CSV + Excel</div><div class="repo-meta-item"><strong>Licencia</strong>CC-BY 4.0</div><div class="repo-meta-item"><strong>Año</strong>2024</div></div><a class="repo-link" href="https://zenodo.org" target="_blank"><i class="ti ti-external-link" style="font-size:11px"></i> Acceder en Zenodo</a></div>
-      <div class="repo-card"><div class="repo-badge"><i class="ti ti-database" style="font-size:12px"></i> Zenodo</div><div class="repo-title">Espectros FTIR y Raman: compositos EPDM/Bi₂O₃/grafeno</div><div class="repo-desc">Espectros de infrarrojo y Raman de compuestos EPDM con Bi₂O₃ y nanoplaquetas de grafeno. Asociado a Polymers 2024.</div><div class="repo-meta"><div class="repo-meta-item"><strong>Formato</strong>JCAMP-DX + CSV</div><div class="repo-meta-item"><strong>Licencia</strong>CC-BY 4.0</div><div class="repo-meta-item"><strong>Año</strong>2024</div></div><a class="repo-link" href="https://zenodo.org" target="_blank"><i class="ti ti-external-link" style="font-size:11px"></i> Acceder en Zenodo</a></div>
-      <div class="repo-card"><div class="repo-badge"><i class="ti ti-database" style="font-size:12px"></i> Zenodo</div><div class="repo-title">Datos de atenuación gamma: fluoroelastómeros con grafito y Bi₂O₃</div><div class="repo-desc">Coeficientes de atenuación lineal y másico para distintas formulaciones de compositos fluoroelastoméricos a múltiples energías.</div><div class="repo-meta"><div class="repo-meta-item"><strong>Formato</strong>CSV + PDF</div><div class="repo-meta-item"><strong>Licencia</strong>CC-BY 4.0</div><div class="repo-meta-item"><strong>Año</strong>2024</div></div><a class="repo-link" href="https://zenodo.org" target="_blank"><i class="ti ti-external-link" style="font-size:11px"></i> Acceder en Zenodo</a></div>
-      <div class="repo-card"><div class="repo-badge"><i class="ti ti-database" style="font-size:12px"></i> Zenodo</div><div class="repo-title">Propiedades mecánicas y microbiológicas: caucho natural/Eucalyptus nitens</div><div class="repo-desc">Datos de tensión-deformación e inhibición microbiológica de materiales elastoméricos con subproductos de Eucalyptus nitens.</div><div class="repo-meta"><div class="repo-meta-item"><strong>Formato</strong>CSV + Excel</div><div class="repo-meta-item"><strong>Licencia</strong>CC-BY 4.0</div><div class="repo-meta-item"><strong>Año</strong>2024</div></div><a class="repo-link" href="https://zenodo.org" target="_blank"><i class="ti ti-external-link" style="font-size:11px"></i> Acceder en Zenodo</a></div>
-      <div class="repo-card"><div class="repo-badge"><i class="ti ti-database" style="font-size:12px"></i> Repositorio UdeC</div><div class="repo-title">Tesis: compuestos EPDM/grafeno/Bi₂O₃ — Gabriela Álvarez Cortez</div><div class="repo-desc">Tesis de Magíster completa con datos de síntesis, caracterización y propiedades físico-mecánicas de compositos EPDM.</div><div class="repo-meta"><div class="repo-meta-item"><strong>Formato</strong>PDF + datos</div><div class="repo-meta-item"><strong>Licencia</strong>CC-BY</div><div class="repo-meta-item"><strong>Año</strong>2023</div></div><a class="repo-link" href="http://repositorio.udec.cl/jspui/handle/11594/12037" target="_blank"><i class="ti ti-external-link" style="font-size:11px"></i> Repositorio UdeC</a></div>
+      <div class="repo-card"><div class="repo-badge"><i class="ti ti-database" style="font-size:12px"></i> Zenodo</div><div class="repo-title" data-t="ds-1-title">Datos mecánicos y térmicos: fluoroelastómero/grafito/Bi₂O₃</div><div class="repo-desc" data-t="ds-1-desc">Ensayos mecánicos y térmicos de compositos fluoroelastoméricos para blindaje gamma. Asociado a Polymer Composites 2024.</div><div class="repo-meta"><div class="repo-meta-item"><strong data-t="ds-format">Formato</strong>CSV + Excel</div><div class="repo-meta-item"><strong data-t="ds-license">Licencia</strong>CC-BY 4.0</div><div class="repo-meta-item"><strong data-t="ds-year">Año</strong>2024</div></div><a class="repo-link" href="https://zenodo.org" target="_blank" data-t="ds-zenodo-link"><i class="ti ti-external-link" style="font-size:11px"></i> Acceder en Zenodo</a></div>
+      <div class="repo-card"><div class="repo-badge"><i class="ti ti-database" style="font-size:12px"></i> Zenodo</div><div class="repo-title" data-t="ds-2-title">Espectros FTIR y Raman: compositos EPDM/Bi₂O₃/grafeno</div><div class="repo-desc" data-t="ds-2-desc">Espectros de infrarrojo y Raman de compuestos EPDM con Bi₂O₃ y nanoplaquetas de grafeno. Asociado a Polymers 2024.</div><div class="repo-meta"><div class="repo-meta-item"><strong data-t="ds-format">Formato</strong>JCAMP-DX + CSV</div><div class="repo-meta-item"><strong data-t="ds-license">Licencia</strong>CC-BY 4.0</div><div class="repo-meta-item"><strong data-t="ds-year">Año</strong>2024</div></div><a class="repo-link" href="https://zenodo.org" target="_blank" data-t="ds-zenodo-link"><i class="ti ti-external-link" style="font-size:11px"></i> Acceder en Zenodo</a></div>
+      <div class="repo-card"><div class="repo-badge"><i class="ti ti-database" style="font-size:12px"></i> Zenodo</div><div class="repo-title" data-t="ds-3-title">Datos de atenuación gamma: fluoroelastómeros con grafito y Bi₂O₃</div><div class="repo-desc" data-t="ds-3-desc">Coeficientes de atenuación lineal y másico para distintas formulaciones de compositos fluoroelastoméricos a múltiples energías.</div><div class="repo-meta"><div class="repo-meta-item"><strong data-t="ds-format">Formato</strong>CSV + PDF</div><div class="repo-meta-item"><strong data-t="ds-license">Licencia</strong>CC-BY 4.0</div><div class="repo-meta-item"><strong data-t="ds-year">Año</strong>2024</div></div><a class="repo-link" href="https://zenodo.org" target="_blank" data-t="ds-zenodo-link"><i class="ti ti-external-link" style="font-size:11px"></i> Acceder en Zenodo</a></div>
+      <div class="repo-card"><div class="repo-badge"><i class="ti ti-database" style="font-size:12px"></i> Zenodo</div><div class="repo-title" data-t="ds-4-title">Propiedades mecánicas y microbiológicas: caucho natural/Eucalyptus nitens</div><div class="repo-desc" data-t="ds-4-desc">Datos de tensión-deformación e inhibición microbiológica de materiales elastoméricos con subproductos de Eucalyptus nitens.</div><div class="repo-meta"><div class="repo-meta-item"><strong data-t="ds-format">Formato</strong>CSV + Excel</div><div class="repo-meta-item"><strong data-t="ds-license">Licencia</strong>CC-BY 4.0</div><div class="repo-meta-item"><strong data-t="ds-year">Año</strong>2024</div></div><a class="repo-link" href="https://zenodo.org" target="_blank" data-t="ds-zenodo-link"><i class="ti ti-external-link" style="font-size:11px"></i> Acceder en Zenodo</a></div>
+      <div class="repo-card"><div class="repo-badge" data-t="ds-5-badge"><i class="ti ti-database" style="font-size:12px"></i> Repositorio UdeC</div><div class="repo-title" data-t="ds-5-title">Tesis: compuestos EPDM/grafeno/Bi₂O₃ — Gabriela Álvarez Cortez</div><div class="repo-desc" data-t="ds-5-desc">Tesis de Magíster completa con datos de síntesis, caracterización y propiedades físico-mecánicas de compositos EPDM.</div><div class="repo-meta"><div class="repo-meta-item" data-t="ds-pdf-data"><strong data-t="ds-format">Formato</strong>PDF + datos</div><div class="repo-meta-item"><strong data-t="ds-license">Licencia</strong>CC-BY</div><div class="repo-meta-item"><strong data-t="ds-year">Año</strong>2023</div></div><a class="repo-link" href="http://repositorio.udec.cl/jspui/handle/11594/12037" target="_blank" data-t="link-repo-udec"><i class="ti ti-external-link" style="font-size:11px"></i> Repositorio UdeC</a></div>
     </div>
   </div>
 
@@ -1406,57 +1406,57 @@
       </div>
       <div>
         <div style="font-size:14px;font-weight:500;color:var(--text);margin-bottom:4px;" id="t-bds-repo-title">Repositorio de Espectroscopía Dieléctrica de Banda Ancha (BDS)</div>
-        <div style="font-size:13px;color:var(--muted);line-height:1.6;">Datos generados en el marco del proyecto <strong style="color:var(--text);">FONDEQUIP EQM250110</strong> — Espectrómetro BDS 50. Este repositorio centraliza las mediciones de espectroscopía dieléctrica e impedancia realizadas con el equipamiento adquirido, disponibles para la comunidad científica nacional e internacional bajo acceso abierto.</div>
+        <div style="font-size:13px;color:var(--muted);line-height:1.6;" data-t="bds-repo-p">Datos generados en el marco del proyecto <strong style="color:var(--text);">FONDEQUIP EQM250110</strong> — Espectrómetro BDS 50. Este repositorio centraliza las mediciones de espectroscopía dieléctrica e impedancia realizadas con el equipamiento adquirido, disponibles para la comunidad científica nacional e internacional bajo acceso abierto.</div>
       </div>
     </div>
 
     <div class="sec-header" style="margin-bottom:8px;">
       <span class="section-label" id="t-label-bds-repo">Datasets · FONDEQUIP EQM250110</span>
     </div>
-    <p style="font-size:13px;color:var(--muted);margin-bottom:20px;">Los enlaces a los datasets en Zenodo se irán incorporando a medida que los datos sean procesados y depositados. Todos los conjuntos incluyen datos crudos, parámetros de medición y README con metodología.</p>
+    <p style="font-size:13px;color:var(--muted);margin-bottom:20px;" data-t="bds-prep-p">Los enlaces a los datasets en Zenodo se irán incorporando a medida que los datos sean procesados y depositados. Todos los conjuntos incluyen datos crudos, parámetros de medición y README con metodología.</p>
 
     <div class="repo-grid">
       <div class="repo-card" style="border:1.5px dashed var(--border);background:var(--bg);">
-        <div class="repo-badge" style="background:var(--bg);border:1px solid var(--border);color:var(--hint);"><i class="ti ti-clock" style="font-size:12px"></i> Próximamente</div>
-        <div class="repo-title" style="color:var(--muted);">Espectros dieléctricos: nanocompositos elastoméricos con grafeno</div>
-        <div class="repo-desc">Mediciones BDS de permitividad y conductividad en función de la frecuencia (10⁻² – 10⁷ Hz) para nanocompositos con distintas cargas de grafeno.</div>
+        <div class="repo-badge" style="background:var(--bg);border:1px solid var(--border);color:var(--hint);" data-t="ds-soon"><i class="ti ti-clock" style="font-size:12px"></i> Próximamente</div>
+        <div class="repo-title" style="color:var(--muted);" data-t="bds-ds-1-title">Espectros dieléctricos: nanocompositos elastoméricos con grafeno</div>
+        <div class="repo-desc" data-t="bds-ds-1-desc">Mediciones BDS de permitividad y conductividad en función de la frecuencia (10⁻² – 10⁷ Hz) para nanocompositos con distintas cargas de grafeno.</div>
         <div class="repo-meta">
-          <div class="repo-meta-item"><strong>Formato</strong>CSV + raw BDS</div>
-          <div class="repo-meta-item"><strong>Licencia</strong>CC-BY 4.0</div>
+          <div class="repo-meta-item"><strong data-t="ds-format">Formato</strong>CSV + raw BDS</div>
+          <div class="repo-meta-item"><strong data-t="ds-license">Licencia</strong>CC-BY 4.0</div>
         </div>
-        <span style="font-size:11px;color:var(--hint);font-style:italic;">Dataset en preparación</span>
+        <span style="font-size:11px;color:var(--hint);font-style:italic;" data-t="ds-in-prep">Dataset en preparación</span>
       </div>
 
       <div class="repo-card" style="border:1.5px dashed var(--border);background:var(--bg);">
-        <div class="repo-badge" style="background:var(--bg);border:1px solid var(--border);color:var(--hint);"><i class="ti ti-clock" style="font-size:12px"></i> Próximamente</div>
-        <div class="repo-title" style="color:var(--muted);">Espectros de impedancia: fluoroelastómeros con Bi₂O₃</div>
-        <div class="repo-desc">Datos de espectroscopía de impedancia compleja de compositos fluoroelastoméricos con distintos contenidos de Bi₂O₃ y materiales grafíticos.</div>
+        <div class="repo-badge" style="background:var(--bg);border:1px solid var(--border);color:var(--hint);" data-t="ds-soon"><i class="ti ti-clock" style="font-size:12px"></i> Próximamente</div>
+        <div class="repo-title" style="color:var(--muted);" data-t="bds-ds-2-title">Espectros de impedancia: fluoroelastómeros con Bi₂O₃</div>
+        <div class="repo-desc" data-t="bds-ds-2-desc">Datos de espectroscopía de impedancia compleja de compositos fluoroelastoméricos con distintos contenidos de Bi₂O₃ y materiales grafíticos.</div>
         <div class="repo-meta">
-          <div class="repo-meta-item"><strong>Formato</strong>CSV + raw BDS</div>
-          <div class="repo-meta-item"><strong>Licencia</strong>CC-BY 4.0</div>
+          <div class="repo-meta-item"><strong data-t="ds-format">Formato</strong>CSV + raw BDS</div>
+          <div class="repo-meta-item"><strong data-t="ds-license">Licencia</strong>CC-BY 4.0</div>
         </div>
-        <span style="font-size:11px;color:var(--hint);font-style:italic;">Dataset en preparación</span>
+        <span style="font-size:11px;color:var(--hint);font-style:italic;" data-t="ds-in-prep">Dataset en preparación</span>
       </div>
 
       <div class="repo-card" style="border:1.5px dashed var(--border);background:var(--bg);">
-        <div class="repo-badge" style="background:var(--bg);border:1px solid var(--border);color:var(--hint);"><i class="ti ti-clock" style="font-size:12px"></i> Próximamente</div>
-        <div class="repo-title" style="color:var(--muted);">Dinámica dieléctrica: biopolímeros y vitrimeros bio-basados</div>
-        <div class="repo-desc">Mediciones de relajación dieléctrica y transición vítrea en sistemas poliméricos bio-basados analizados con el espectrómetro BDS 50.</div>
+        <div class="repo-badge" style="background:var(--bg);border:1px solid var(--border);color:var(--hint);" data-t="ds-soon"><i class="ti ti-clock" style="font-size:12px"></i> Próximamente</div>
+        <div class="repo-title" style="color:var(--muted);" data-t="bds-ds-3-title">Dinámica dieléctrica: biopolímeros y vitrimeros bio-basados</div>
+        <div class="repo-desc" data-t="bds-ds-3-desc">Mediciones de relajación dieléctrica y transición vítrea en sistemas poliméricos bio-basados analizados con el espectrómetro BDS 50.</div>
         <div class="repo-meta">
-          <div class="repo-meta-item"><strong>Formato</strong>CSV + raw BDS</div>
-          <div class="repo-meta-item"><strong>Licencia</strong>CC-BY 4.0</div>
+          <div class="repo-meta-item"><strong data-t="ds-format">Formato</strong>CSV + raw BDS</div>
+          <div class="repo-meta-item"><strong data-t="ds-license">Licencia</strong>CC-BY 4.0</div>
         </div>
-        <span style="font-size:11px;color:var(--hint);font-style:italic;">Dataset en preparación</span>
+        <span style="font-size:11px;color:var(--hint);font-style:italic;" data-t="ds-in-prep">Dataset en preparación</span>
       </div>
     </div>
 
     <div style="margin-top:20px;padding:14px 18px;background:var(--bg);border:1px solid var(--border);border-radius:6px;display:flex;align-items:center;gap:12px;">
       <i class="ti ti-info-circle" style="font-size:18px;color:var(--g);flex-shrink:0;"></i>
-      <p style="font-size:12px;color:var(--muted);margin:0;line-height:1.6;">Para acceder anticipadamente a datos o colaborar en el uso del equipamiento BDS 50, contacte directamente al laboratorio. El acceso nacional al espectrómetro es parte del compromiso del proyecto FONDEQUIP.</p>
+      <p style="font-size:12px;color:var(--muted);margin:0;line-height:1.6;" data-t="bds-contact-p">Para acceder anticipadamente a datos o colaborar en el uso del equipamiento BDS 50, contacte directamente al laboratorio. El acceso nacional al espectrómetro es parte del compromiso del proyecto FONDEQUIP.</p>
     </div>
   </div>
   <div class="fair-wrap">
-    <div class="sec-header"><span class="section-label">Principios FAIR — cómo acceder y reutilizar nuestros datos</span></div>
+    <div class="sec-header"><span class="section-label" data-t="label-fair">Principios FAIR — cómo acceder y reutilizar nuestros datos</span></div>
     <div class="fair-grid">
       <div class="fair-item"><div class="fair-letter">F</div><div class="fair-title" id="t-fair-f-title">Findable · Encontrable</div><div class="fair-body" id="t-fair-f-body">Todos los datasets tienen DOI permanente asignado por Zenodo o el Repositorio UdeC, indexados en buscadores científicos.</div></div>
       <div class="fair-item"><div class="fair-letter">A</div><div class="fair-title" id="t-fair-a-title">Accessible · Accesible</div><div class="fair-body" id="t-fair-a-body">Los datos son descargables libremente sin registro. Protocolo estándar HTTPS. Metadatos siempre accesibles.</div></div>
@@ -1474,10 +1474,10 @@
           <div style="background:#fff;padding:4px 10px;font-family:var(--serif);font-size:9px;font-style:italic;color:var(--g);text-align:center;">Nano</div>
         </div>
         <span class="footer-name">A²P²·Nano Group</span></div><p class="footer-desc">Universidad de Concepción, Chile</p></div>
-    <div><div class="footer-col-title">Repositorios</div><a class="footer-link" href="https://zenodo.org" target="_blank">Zenodo</a><a class="footer-link" href="https://orcid.org/0000-0002-5927-9494" target="_blank">ORCID</a><a class="footer-link" href="http://repositorio.udec.cl" target="_blank">Repositorio UdeC</a></div>
-    <div><div class="footer-col-title">Contacto</div><div class="footer-contact-item"><i class="ti ti-mail"></i>hector.aguilar@udec.cl</div></div>
+    <div><div class="footer-col-title" data-t="footer-repositorios">Repositorios</div><a class="footer-link" href="https://zenodo.org" target="_blank">Zenodo</a><a class="footer-link" href="https://orcid.org/0000-0002-5927-9494" target="_blank">ORCID</a><a class="footer-link" href="http://repositorio.udec.cl" target="_blank" data-t="footer-repo-udec">Repositorio UdeC</a></div>
+    <div><div class="footer-col-title" data-t="nav-contacto">Contacto</div><div class="footer-contact-item"><i class="ti ti-mail"></i>hector.aguilar@udec.cl</div></div>
   </div>
-  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group</span><span class="footer-bottom-l">Ciencia abierta · Datos FAIR · CC-BY 4.0</span></div>
+  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group</span><span class="footer-bottom-l" data-t="footer-fair">Ciencia abierta · Datos FAIR · CC-BY 4.0</span></div>
 </section>
 
 <!-- ═══════ CONTACTO ═══════ -->
@@ -1489,18 +1489,18 @@
   <div class="contact-grid">
     <div>
       <p style="font-size:15px;color:var(--muted);line-height:1.8;font-weight:400;margin-bottom:28px;" id="t-contact-p">Si eres investigador/a interesado/a en colaborar, estudiante que desea integrarse al grupo, o necesitas consultar sobre nuestros datos abiertos o asesoría en materiales poliméricos, escríbenos.</p>
-      <div class="contact-info-item"><div class="contact-icon"><i class="ti ti-user"></i></div><div><div class="contact-label">Investigador principal</div><div class="contact-val">Dr. Héctor Esteban Aguilar Bolados<br>Profesor Asociado · Departamento de Polímeros</div></div></div>
-      <div class="contact-info-item"><div class="contact-icon"><i class="ti ti-mail"></i></div><div><div class="contact-label">Correo electrónico</div><div class="contact-val">hector.aguilar@udec.cl</div></div></div>
-      <div class="contact-info-item"><div class="contact-icon"><i class="ti ti-map-pin"></i></div><div><div class="contact-label">Dirección</div><div class="contact-val">Departamento de Polímeros · Facultad de Ciencias Químicas<br>Universidad de Concepción<br>Víctor Lamas 1290, Concepción, Chile</div></div></div>
-      <div class="contact-info-item"><div class="contact-icon"><i class="ti ti-brand-orcid"></i></div><div><div class="contact-label">Perfiles académicos</div><div class="contact-val">ORCID: 0000-0002-5927-9494<br>Scopus · ResearchGate · Zenodo</div></div></div>
+      <div class="contact-info-item"><div class="contact-icon"><i class="ti ti-user"></i></div><div><div class="contact-label" data-t="contact-label-pi">Investigador principal</div><div class="contact-val" data-t="contact-pi-val">Dr. Héctor Esteban Aguilar Bolados<br>Profesor Asociado · Departamento de Polímeros</div></div></div>
+      <div class="contact-info-item"><div class="contact-icon"><i class="ti ti-mail"></i></div><div><div class="contact-label" data-t="contact-label-mail">Correo electrónico</div><div class="contact-val">hector.aguilar@udec.cl</div></div></div>
+      <div class="contact-info-item"><div class="contact-icon"><i class="ti ti-map-pin"></i></div><div><div class="contact-label" data-t="contact-label-addr">Dirección</div><div class="contact-val" data-t="contact-addr-val">Departamento de Polímeros · Facultad de Ciencias Químicas<br>Universidad de Concepción<br>Víctor Lamas 1290, Concepción, Chile</div></div></div>
+      <div class="contact-info-item"><div class="contact-icon"><i class="ti ti-brand-orcid"></i></div><div><div class="contact-label" data-t="contact-label-prof">Perfiles académicos</div><div class="contact-val">ORCID: 0000-0002-5927-9494<br>Scopus · ResearchGate · Zenodo</div></div></div>
     </div>
     <div class="form-wrap">
-      <div style="font-size:10px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--hint);margin-bottom:18px;">Formulario de contacto</div>
-      <div class="form-field"><label class="form-label" id="t-form-nombre">Nombre completo</label><input class="form-input" type="text" placeholder="Su nombre"></div>
-      <div class="form-field"><label class="form-label" id="t-form-email">Correo electrónico</label><input class="form-input" type="email" placeholder="correo@institución.cl"></div>
-      <div class="form-field"><label class="form-label" id="t-form-inst">Institución / Afiliación</label><input class="form-input" type="text" placeholder="Universidad o empresa"></div>
-      <div class="form-field"><label class="form-label" id="t-form-motivo">Motivo de contacto</label><select class="form-input"><option>Colaboración académica</option><option>Postulación al grupo (Magíster/Doctorado)</option><option>Consulta sobre datos abiertos</option><option>Asesoría técnica en materiales</option><option>Otro</option></select></div>
-      <div class="form-field"><label class="form-label" id="t-form-msg">Mensaje</label><textarea class="form-input" rows="4" placeholder="Describa su consulta o propuesta..."></textarea></div>
+      <div style="font-size:10px;font-weight:500;letter-spacing:0.14em;text-transform:uppercase;color:var(--hint);margin-bottom:18px;" data-t="form-title">Formulario de contacto</div>
+      <div class="form-field"><label class="form-label" id="t-form-nombre">Nombre completo</label><input class="form-input" type="text" placeholder="Su nombre" data-t-ph="form-ph-nombre"></div>
+      <div class="form-field"><label class="form-label" id="t-form-email">Correo electrónico</label><input class="form-input" type="email" placeholder="correo@institución.cl" data-t-ph="form-ph-email"></div>
+      <div class="form-field"><label class="form-label" id="t-form-inst">Institución / Afiliación</label><input class="form-input" type="text" placeholder="Universidad o empresa" data-t-ph="form-ph-inst"></div>
+      <div class="form-field"><label class="form-label" id="t-form-motivo">Motivo de contacto</label><select class="form-input"><option data-t="form-opt-1">Colaboración académica</option><option data-t="form-opt-2">Postulación al grupo (Magíster/Doctorado)</option><option data-t="form-opt-3">Consulta sobre datos abiertos</option><option data-t="form-opt-4">Asesoría técnica en materiales</option><option data-t="form-opt-5">Otro</option></select></div>
+      <div class="form-field"><label class="form-label" id="t-form-msg">Mensaje</label><textarea class="form-input" rows="4" placeholder="Describa su consulta o propuesta..." data-t-ph="form-ph-msg"></textarea></div>
       <button class="btn btn-prim" style="width:100%;margin-top:4px;" id="t-form-btn">Enviar mensaje</button>
     </div>
   </div>
@@ -1514,10 +1514,10 @@
           <div style="background:#fff;padding:4px 10px;font-family:var(--serif);font-size:9px;font-style:italic;color:var(--g);text-align:center;">Nano</div>
         </div>
         <span class="footer-name">A²P²·Nano Group</span></div><p class="footer-desc">Universidad de Concepción, Chile</p></div>
-    <div><div class="footer-col-title">Secciones</div><span class="footer-link" onclick="show('inicio')">Inicio</span><span class="footer-link" onclick="show('investigacion')">Investigación</span><span class="footer-link" onclick="show('datos')">Resultados & datos</span></div>
-    <div><div class="footer-col-title">Perfiles</div><div class="footer-contact-item"><i class="ti ti-brand-orcid"></i>ORCID: 0000-0002-5927-9494</div><div class="footer-contact-item"><i class="ti ti-database"></i>Zenodo</div></div>
+    <div><div class="footer-col-title" data-t="footer-secciones">Secciones</div><span class="footer-link" onclick="show('inicio')" data-t="nav-inicio">Inicio</span><span class="footer-link" onclick="show('investigacion')" data-t="nav-investigacion">Investigación</span><span class="footer-link" onclick="show('datos')" data-t="nav-datos">Resultados & datos</span></div>
+    <div><div class="footer-col-title" data-t="footer-perfiles">Perfiles</div><div class="footer-contact-item"><i class="ti ti-brand-orcid"></i>ORCID: 0000-0002-5927-9494</div><div class="footer-contact-item"><i class="ti ti-database"></i>Zenodo</div></div>
   </div>
-  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group — Universidad de Concepción</span><span class="footer-bottom-l">Ciencia abierta · Datos FAIR</span></div>
+  <div class="footer-bottom"><span class="footer-bottom-l">© 2025 A²P²·Nano Group — Universidad de Concepción</span><span class="footer-bottom-l" data-t="footer-fair-short">Ciencia abierta · Datos FAIR</span></div>
 </section>
 
 <script>
@@ -1655,6 +1655,18 @@
       const el = document.getElementById('t-' + id);
       if (el) el.innerHTML = translations[id][lang];
     });
+    // Elements marked with data-t="key" (allows the same text in several places)
+    document.querySelectorAll('[data-t]').forEach(el => {
+      const t = translations[el.dataset.t];
+      if (t) el.innerHTML = t[lang];
+    });
+    document.querySelectorAll('[data-t-ph]').forEach(el => {
+      const t = translations[el.dataset.tPh];
+      if (t) el.placeholder = t[lang];
+    });
+    document.documentElement.lang = lang;
+    document.getElementById('burger').setAttribute('aria-label', translations['menu-aria'][lang]);
+    try { localStorage.setItem('a2p2-lang', lang); } catch (e) {}
     // Also update mobile nav
     ['inicio','quienes','investigacion','vinculacion','datos','contacto'].forEach(s => {
       const el = document.getElementById('mnav-' + s);
@@ -1681,6 +1693,11 @@
     document.getElementById('inv-' + id).classList.add('active');
   }
   // ── OPENALEX METRICS ──
+  function setStatus(key) {
+    const el = document.getElementById('metrics-status');
+    el.dataset.t = key;
+    el.textContent = translations[key][currentLang];
+  }
   async function loadMetrics() {
     try {
       // Héctor Aguilar Bolados
@@ -1690,9 +1707,9 @@
       document.getElementById('h-cites').textContent = d1.cited_by_count ?? '—';
       document.getElementById('h-hindex').textContent = d1.summary_stats?.h_index ?? '—';
 
-      document.getElementById('metrics-status').textContent = 'Datos en tiempo real · OpenAlex';
+      setStatus('metrics-live');
     } catch(e) {
-      document.getElementById('metrics-status').textContent = 'No se pudo cargar datos de OpenAlex';
+      setStatus('metrics-error');
     }
   }
   loadMetrics();
@@ -1721,19 +1738,19 @@
       {lat:-36.82, lng:-73.04, name:'A²P²·Nano Group', inst:'Universidad de Concepción', country:'Concepción, Chile', home:true},
       {lat:-33.45, lng:-70.66, name:'Prof. Mehrdad Yazdani-Pedram', inst:'Universidad de Chile', country:'Santiago, Chile'},
       {lat:-33.45, lng:-70.60, name:'Comisión Chilena de Energía Nuclear', inst:'CChEN · METS · CEFNEN', country:'Santiago, Chile'},
-      {lat:51.03,  lng:13.73,  name:'Prof. Dr. Kathrin Harre', inst:'HTW Dresden — University of Applied Sciences', country:'Dresden, Alemania'},
-      {lat:43.30,  lng:-1.98,  name:'Prof. Dr. Ángel Alegría', inst:'CFM-CSIC / Universidad del País Vasco', country:'San Sebastián, España'},
-      {lat:40.44,  lng:-3.69,  name:'Prof. Dr. Miguel Ángel López Manchado', inst:'ICTP-CSIC', country:'Madrid, España'},
-      {lat:20.97,  lng:-89.62, name:'CICY', inst:'Centro de Investigación Científica de Yucatán', country:'Mérida, México'},
+      {lat:51.03,  lng:13.73,  name:'Prof. Dr. Kathrin Harre', inst:'HTW Dresden — University of Applied Sciences', country:'Dresden, Alemania', country_en:'Dresden, Germany'},
+      {lat:43.30,  lng:-1.98,  name:'Prof. Dr. Ángel Alegría', inst:'CFM-CSIC / Universidad del País Vasco', country:'San Sebastián, España', country_en:'San Sebastián, Spain'},
+      {lat:40.44,  lng:-3.69,  name:'Prof. Dr. Miguel Ángel López Manchado', inst:'ICTP-CSIC', country:'Madrid, España', country_en:'Madrid, Spain'},
+      {lat:20.97,  lng:-89.62, name:'CICY', inst:'Centro de Investigación Científica de Yucatán', country:'Mérida, México', country_en:'Mérida, Mexico'},
     ];
 
     collabs.forEach(c => {
       const marker = L.marker([c.lat, c.lng], {icon: c.home ? iconHome : icon}).addTo(map);
-      marker.bindPopup(`
+      marker.bindPopup(() => `
         <div style="font-family:sans-serif;font-size:12px;min-width:160px;">
           <div style="font-weight:600;color:#5C1020;margin-bottom:2px;">${c.name}</div>
           <div style="color:#444;">${c.inst}</div>
-          <div style="color:#888;font-size:11px;margin-top:2px;">${c.country}</div>
+          <div style="color:#888;font-size:11px;margin-top:2px;">${currentLang === 'en' && c.country_en ? c.country_en : c.country}</div>
         </div>
       `);
     });
@@ -1809,6 +1826,212 @@
   translations['label-wordcloud'] = {es:'Áreas temáticas del grupo', en:'Group research themes'};
   translations['wordcloud-caption'] = {es:'Generado a partir de los títulos y abstracts de las publicaciones del grupo', en:'Generated from the titles and abstracts of the group\'s publications'};
   translations['map-caption'] = {es:'Instituciones colaboradoras activas · haz clic en cada punto para más información', en:'Active collaborating institutions · click each point for more information'};
+
+  // Translations: rest of the page (elements marked with data-t / data-t-ph)
+  Object.assign(translations, {
+    "nav-inicio": {es:"Inicio", en:"Home"},
+    "nav-quienes": {es:"Quiénes somos", en:"About us"},
+    "nav-investigacion": {es:"Investigación", en:"Research"},
+    "nav-vinculacion": {es:"Vinculación", en:"Outreach"},
+    "nav-datos": {es:"Resultados & datos", en:"Results & data"},
+    "nav-contacto": {es:"Contacto", en:"Contact"},
+    "footer-secciones": {es:"Secciones", en:"Sections"},
+    "footer-contacto-perfiles": {es:"Contacto & perfiles", en:"Contact & profiles"},
+    "footer-perfiles": {es:"Perfiles", en:"Profiles"},
+    "footer-repositorios": {es:"Repositorios", en:"Repositories"},
+    "footer-repo-udec": {es:"Repositorio UdeC", en:"UdeC Repository"},
+    "footer-fcq": {es:"<i class=\"ti ti-map-pin\"></i>Facultad de Ciencias Químicas, UdeC", en:"<i class=\"ti ti-map-pin\"></i>Faculty of Chemical Sciences, UdeC"},
+    "footer-fair": {es:"Ciencia abierta · Datos FAIR · CC-BY 4.0", en:"Open science · FAIR data · CC-BY 4.0"},
+    "footer-fair-short": {es:"Ciencia abierta · Datos FAIR", en:"Open science · FAIR data"},
+    "footer-desc-full": {es:"Advanced & Applied Polymer·Nanocomposite Research Group<br> <span style=\"font-size:11px;color:var(--hint);\">Grupo de Investigación en Polímeros Avanzados, Aplicados y Nanocompositos</span><br> Departamento de Polímeros · Facultad de Ciencias Químicas<br> Universidad de Concepción, Chile", en:"Advanced & Applied Polymer·Nanocomposite Research Group<br>\n      <span style=\"font-size:11px;color:var(--hint);\">Grupo de Investigación en Polímeros Avanzados, Aplicados y Nanocompositos</span><br>\n      Department of Polymers · Faculty of Chemical Sciences<br>\n      Universidad de Concepción, Chile"},
+    "news-1-tag": {es:"Publicación 2026", en:"Publication 2026"},
+    "news-2-tag": {es:"Proyecto Fondecyt 2025", en:"Fondecyt Project 2025"},
+    "news-2-title": {es:"Lanthanides-borates-based elastomer nanocomposites for flexible neutron shielding (1251697) — Investigador principal", en:"Lanthanides-borates-based elastomer nanocomposites for flexible neutron shielding (1251697) — Principal Investigator"},
+    "news-2-date": {es:"Inicio abril 2025", en:"Started April 2025"},
+    "news-3-tag": {es:"Equipamiento 2025", en:"Equipment 2025"},
+    "news-3-title": {es:"Adquisición del espectrómetro BDS 50 (dieléctrico/impedancia) FONDEQUIP — acceso nacional a espectroscopías de baja frecuencia", en:"Acquisition of the BDS 50 dielectric/impedance spectrometer (FONDEQUIP) — national access to low-frequency spectroscopies"},
+    "news-3-date": {es:"Diciembre 2025", en:"December 2025"},
+    "metrics-loading": {es:"Cargando datos desde OpenAlex...", en:"Loading data from OpenAlex..."},
+    "hab-role": {es:"Investigador Principal · Profesor Asociado", en:"Principal Investigator · Associate Professor"},
+    "hab-inst": {es:"Departamento de Polímeros · FCQ · Universidad de Concepción", en:"Department of Polymers · Faculty of Chemical Sciences · Universidad de Concepción"},
+    "hab-body": {es:"Doctor en Química, Universidad de Chile (2015). Postdoctorado FONDECYT (2017–2020). Desde 2021 Profesor Asociado en el Departamento de Polímeros de la UdeC. Investiga nanocompositos elastoméricos para blindaje de radiación ionizante, grafeno funcionalizado y fluoroelastómeros de alto desempeño.", en:"PhD in Chemistry, Universidad de Chile (2015). FONDECYT Postdoctoral Fellow (2017–2020). Associate Professor at the Department of Polymers, UdeC, since 2021. Research on elastomeric nanocomposites for ionizing radiation shielding, functionalized graphene and high-performance fluoroelastomers."},
+    "hab-tag-1": {es:"Nanocompositos elastoméricos", en:"Elastomeric nanocomposites"},
+    "hab-tag-2": {es:"Grafeno funcionalizado", en:"Functionalized graphene"},
+    "hab-tag-3": {es:"Blindaje radiológico flexible", en:"Flexible radiation shielding"},
+    "hab-tag-4": {es:"Fluoroelastómeros", en:"Fluoroelastomers"},
+    "md-role": {es:"Director · Profesor", en:"Director · Professor"},
+    "md-inst": {es:"Departamento de Química Orgánica · FCQ · Universidad de Concepción", en:"Department of Organic Chemistry · Faculty of Chemical Sciences · Universidad de Concepción"},
+    "md-body": {es:"Doctor por la Universidad Paul Sabatier, Toulouse, Francia. Profesor en el Departamento de Química Orgánica de la UdeC con amplia trayectoria en síntesis de polímeros orgánicos y biopolímeros. Sus líneas incluyen hidrogeles biocompatibles y compuestos organometálicos con aplicaciones biomédicas.", en:"PhD from Université Paul Sabatier, Toulouse, France. Professor at the Department of Organic Chemistry, UdeC, with a long track record in the synthesis of organic polymers and biopolymers. Research lines include biocompatible hydrogels and organometallic compounds with biomedical applications."},
+    "md-tag-1": {es:"Polímeros orgánicos", en:"Organic polymers"},
+    "md-tag-2": {es:"Biopolímeros anfifílicos", en:"Amphiphilic biopolymers"},
+    "md-tag-3": {es:"Hidrogeles biocompatibles", en:"Biocompatible hydrogels"},
+    "md-tag-4": {es:"Compuestos organometálicos", en:"Organometallic compounds"},
+    "collab-mm-area": {es:"Área: <strong>Química orgánica y computacional de materiales</strong>", en:"Area: <strong>Organic and computational materials chemistry</strong>"},
+    "collab-mji-area": {es:"Área: <strong>Nanocompositos elastoméricos y materiales para transición energética</strong>", en:"Area: <strong>Elastomeric nanocomposites and materials for the energy transition</strong>"},
+    "collab-fm-role": {es:"CCHEN · Director CEFNEN", en:"CCHEN · Director of CEFNEN"},
+    "collab-fm-area": {es:"Área: <strong>Física nuclear, espectroscopía de neutrones y blindaje radiológico</strong>", en:"Area: <strong>Nuclear physics, neutron spectroscopy and radiation shielding</strong>"},
+    "ment-1-dept": {es:"Dpto. Química Orgánica y Fisicoquímica · FCQ y Farmacéuticas · +40 años de trayectoria", en:"Dept. of Organic and Physical Chemistry · Faculty of Chemical and Pharmaceutical Sciences · 40+ year career"},
+    "ment-1-tag-1": {es:"Nanocompositos", en:"Nanocomposites"},
+    "ment-1-tag-2": {es:"Arcillas nanométricas", en:"Nanoclays"},
+    "ment-1-tag-3": {es:"Biopolímeros", en:"Biopolymers"},
+    "ment-1-quote": {es:"\"Su visión pionera en química de polímeros en Chile estableció las bases sobre las que construimos cada nuevo compuesto. Nos enseñó que la paciencia en el laboratorio es inseparable del rigor intelectual.\"", en:"\"A pioneering vision of polymer chemistry in Chile that laid the foundations on which we build every new compound, and the lesson that patience in the laboratory is inseparable from intellectual rigour.\""},
+    "ment-2-inst": {es:"ICTP-CSIC, Madrid, España", en:"ICTP-CSIC, Madrid, Spain"},
+    "ment-2-dept": {es:"Instituto de Ciencia y Tecnología de Polímeros · Profesor de Investigación", en:"Instituto de Ciencia y Tecnología de Polímeros · Research Professor"},
+    "ment-2-tag-1": {es:"Cauchos alto rendimiento", en:"High-performance rubbers"},
+    "ment-2-tag-2": {es:"Elastómeros autoreparables", en:"Self-healing elastomers"},
+    "ment-2-tag-3": {es:"Grafeno en polímeros", en:"Graphene in polymers"},
+    "ment-2-quote": {es:"\"Su trabajo en cauchos de alto rendimiento nos abrió la perspectiva internacional y nos enseñó a plantear preguntas con ambición científica real, conectando la ciencia básica con el impacto tecnológico.\"", en:"\"Work on high-performance rubbers that opened an international perspective for us and taught us to ask questions with genuine scientific ambition, connecting basic science with technological impact.\""},
+    "ment-3-inst": {es:"CFM-CSIC/UPV·EHU, San Sebastián, España", en:"CFM-CSIC/UPV·EHU, San Sebastián, Spain"},
+    "ment-3-dept": {es:"Centro de Física de Materiales · Catedrático · Dpto. Polímeros y Materiales Avanzados", en:"Centro de Física de Materiales · Full Professor · Dept. of Polymers and Advanced Materials"},
+    "ment-3-tag-1": {es:"Dinámica molecular", en:"Molecular dynamics"},
+    "ment-3-tag-2": {es:"Espectroscopía dieléctrica", en:"Dielectric spectroscopy"},
+    "ment-3-tag-3": {es:"Transición vítrea", en:"Glass transition"},
+    "ment-3-quote": {es:"\"Su dominio de la espectroscopía dieléctrica y la física de polímeros nos enseñó a leer la movilidad molecular donde otros solo ven silencio, elevando nuestras preguntas a una dimensión experimental de verdadera frontera.\"", en:"\"A command of dielectric spectroscopy and polymer physics that taught us to read molecular mobility where others see only silence, raising our questions to a truly frontier experimental level.\""},
+    "stu-phd": {es:"Doctorado · Universidad de Concepción", en:"PhD · Universidad de Concepción"},
+    "stu-phd-status": {es:"Tesista doctoral en curso", en:"Doctoral thesis in progress"},
+    "stu-ug": {es:"Pregrado · Universidad de Concepción", en:"Undergraduate · Universidad de Concepción"},
+    "stu-ug-status": {es:"Memoria de título en curso", en:"Undergraduate thesis in progress"},
+    "stu-intern": {es:"Practicante · Universidad de Concepción", en:"Intern · Universidad de Concepción"},
+    "stu-intern-status": {es:"Práctica profesional en curso", en:"Professional internship in progress"},
+    "stu-msc": {es:"Master · Univ. de Ciencias Aplicadas de Dresden", en:"Master's · HTW Dresden University of Applied Sciences"},
+    "stu-msc-status": {es:"Tesis de máster en curso", en:"Master's thesis in progress"},
+    "badge-mg": {es:"Mg.", en:"MSc"},
+    "badge-pregrado": {es:"Pregrado", en:"Undergrad."},
+    "alum-phd-uch-2024": {es:"Doctorado en Química · Universidad de Chile · 2024", en:"PhD in Chemistry · Universidad de Chile · 2024"},
+    "alum-msc-uch-2023": {es:"Magíster en Química · Universidad de Chile · 2023", en:"MSc in Chemistry · Universidad de Chile · 2023"},
+    "thesis-phd-uch-2023": {es:"Doctorado en Química · Universidad de Chile · 2023", en:"PhD in Chemistry · Universidad de Chile · 2023"},
+    "alum-ug": {es:"Memoria de título · Universidad de Concepción", en:"Undergraduate thesis · Universidad de Concepción"},
+    "infra-1-name": {es:"Espectrómetro BDS 50", en:"BDS 50 spectrometer"},
+    "infra-1-desc": {es:"Espectroscopía dieléctrica/impedancia de baja frecuencia (FONDEQUIP 2025)", en:"Low-frequency dielectric/impedance spectroscopy (FONDEQUIP 2025)"},
+    "infra-2-name": {es:"Analizador dinámico mecánico", en:"Dynamic mechanical analyzer"},
+    "infra-2-desc": {es:"DMA para caracterización viscoelástica de compositos (FONDEQUIP 2023)", en:"DMA for viscoelastic characterization of composites (FONDEQUIP 2023)"},
+    "infra-3-desc": {es:"Análisis térmico diferencial y termogravimetría de materiales poliméricos", en:"Differential thermal analysis and thermogravimetry of polymeric materials"},
+    "infra-4-name": {es:"Espectroscopía FTIR / Raman", en:"FTIR / Raman spectroscopy"},
+    "infra-4-desc": {es:"Caracterización estructural de polímeros, compositos y nanomateriales", en:"Structural characterization of polymers, composites and nanomaterials"},
+    "pub-area-1": {es:"Fluoroelastómeros · Bi₂O₃ · Blindaje gamma · Espectroscopía dieléctrica", en:"Fluoroelastomers · Bi₂O₃ · Gamma shielding · Dielectric spectroscopy"},
+    "pub-area-2": {es:"Polímeros fluorescentes · Hidrogeles", en:"Fluorescent polymers · Hydrogels"},
+    "pub-area-3": {es:"Fluoroelastómeros · Blindaje de radiación", en:"Fluoroelastomers · Radiation shielding"},
+    "pub-area-4": {es:"Caucho natural · Materiales lignocelulósicos", en:"Natural rubber · Lignocellulosic materials"},
+    "pub-area-5": {es:"Poliuretano · Lantánidos luminiscentes", en:"Polyurethane · Luminescent lanthanides"},
+    "pub-area-6": {es:"Fluoroelastómeros · Nanoplaquetas de grafeno", en:"Fluoroelastomers · Graphene nanoplatelets"},
+    "pub-area-7": {es:"Caucho natural · Eucalyptus nitens · Antimicrobiano", en:"Natural rubber · Eucalyptus nitens · Antimicrobial"},
+    "pub-area-8": {es:"EPDM · Bi₂O₃ · Blindaje gamma", en:"EPDM · Bi₂O₃ · Gamma shielding"},
+    "pub-area-9": {es:"Fluoroelastómero · Grafito · Bi₂O₃ · Blindaje gamma", en:"Fluoroelastomer · Graphite · Bi₂O₃ · Gamma shielding"},
+    "pub-tag-emergente": {es:"Emergente", en:"Emerging"},
+    "proj-status-pi": {es:"<span class=\"proj-dot\"></span>En curso · Investigador principal", en:"<span class=\"proj-dot\"></span>Ongoing · Principal Investigator"},
+    "proj-status-coi": {es:"<span class=\"proj-dot\"></span>En curso · Co-investigador", en:"<span class=\"proj-dot\"></span>Ongoing · Co-investigator"},
+    "proj-1-body": {es:"Desarrollo de nanocompositos elastoméricos flexibles basados en lantánidos y boratos para blindaje de neutrones con aplicación en tecnologías de frontera.", en:"Development of flexible elastomeric nanocomposites based on lanthanides and borates for neutron shielding, with applications in frontier technologies."},
+    "proj-2-body": {es:"Vitrimeros nanocompositos bio-basados con entrecruzamiento dual para mejorar propiedades mecánicas y reciclabilidad.", en:"Bio-based nanocomposite vitrimers with dual crosslinking to improve mechanical properties and recyclability."},
+    "proj-3-title": {es:"Adquisición del espectrómetro BDS 50 para reducir brechas tecnológicas y garantizar acceso nacional a espectroscopías de baja frecuencia", en:"Acquisition of the BDS 50 spectrometer to close technological gaps and ensure national access to low-frequency spectroscopies"},
+    "proj-3-body": {es:"Incorporación de equipamiento de punta para espectroscopía dieléctrica de acceso nacional en la Universidad de Concepción.", en:"State-of-the-art dielectric spectroscopy equipment at Universidad de Concepción, open to users across Chile."},
+    "proj-4-body": {es:"Desarrollo de materiales flexibles para blindaje y moderación de radiación de neutrones.", en:"Development of flexible materials for neutron radiation shielding and moderation."},
+    "proj-funding": {es:"Financiamiento", en:"Funding"},
+    "proj-period": {es:"Período", en:"Period"},
+    "thesis-msc-udec-2023": {es:"Magíster en Ciencias con Mención en Química · Universidad de Concepción · 2023", en:"MSc in Science, Chemistry major · Universidad de Concepción · 2023"},
+    "thesis-1-meta": {es:"Autor: <strong>Maldonado Magnere, Santiago Ignacio</strong><br>Prof. guía: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban", en:"Author: <strong>Maldonado Magnere, Santiago Ignacio</strong><br>Supervisors: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban"},
+    "thesis-2-meta": {es:"Autor: <strong>Cuenca Bracamonte, Quimberly Dayana</strong><br>Prof. guía: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban", en:"Author: <strong>Cuenca Bracamonte, Quimberly Dayana</strong><br>Supervisors: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban"},
+    "thesis-3-meta": {es:"Autor: <strong>Águila Toledo, Ernesto Felipe</strong><br>Prof. guía: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban", en:"Author: <strong>Águila Toledo, Ernesto Felipe</strong><br>Supervisors: Yazdani-Pedram, Mehrdad · Aguilar Bolados, Héctor Esteban"},
+    "thesis-4-meta": {es:"Autor: <strong>Álvarez Cortez, Gabriela</strong><br>Prof. guía: Aguilar Bolados, Héctor Esteban", en:"Author: <strong>Álvarez Cortez, Gabriela</strong><br>Supervisor: Aguilar Bolados, Héctor Esteban"},
+    "thesis-def-2024": {es:"<i class=\"ti ti-check\" style=\"font-size:11px\"></i> Defendida 2024", en:"<i class=\"ti ti-check\"></i> Defended 2024"},
+    "thesis-def-2023": {es:"<i class=\"ti ti-check\" style=\"font-size:11px\"></i> Defendida 2023", en:"<i class=\"ti ti-check\"></i> Defended 2023"},
+    "thesis-def-abr-2023": {es:"<i class=\"ti ti-check\" style=\"font-size:11px\"></i> Defendida abril 2023", en:"<i class=\"ti ti-check\"></i> Defended April 2023"},
+    "link-repo-udec": {es:"<i class=\"ti ti-external-link\" style=\"font-size:11px\"></i> Repositorio UdeC", en:"<i class=\"ti ti-external-link\"></i> UdeC Repository"},
+    "collab-nacional": {es:"Nacional", en:"National"},
+    "collab-internacional": {es:"Internacional", en:"International"},
+    "collab-upv-loc": {es:"UPV/EHU · San Sebastián, España", en:"UPV/EHU · San Sebastián, Spain"},
+    "collab-ictp-loc": {es:"Instituto de Ciencia y Tecnología de Polímeros · Madrid, España", en:"Instituto de Ciencia y Tecnología de Polímeros · Madrid, Spain"},
+    "collab-cicy-loc": {es:"Centro de Investigación Científica de Yucatán · México", en:"Centro de Investigación Científica de Yucatán · Mexico"},
+    "act-ws-title": {es:"Primer Workshop \"Cultivando la Ciencia de Frontera en Polímeros\"", en:"First Workshop \"Cultivando la Ciencia de Frontera en Polímeros\" (Cultivating Frontier Polymer Science)"},
+    "act-ws-desc": {es:"Workshop científico abierto organizado por el A²P²·Nano Group en el Auditorio Juan Perelló, FCQ-UdeC. Participaron investigadores en formación y el Dr. Francis Avilés Cetina (CICY, México) como expositor internacional invitado. Financiado por FONDECYT Regular N.º 1251697.", en:"Open scientific workshop organized by the A²P²·Nano Group at the Juan Perelló Auditorium, FCQ-UdeC. Early-career researchers took part, with Dr. Francis Avilés Cetina (CICY, Mexico) as invited international speaker. Funded by FONDECYT Regular No. 1251697."},
+    "act-ws-link": {es:"Ver página del evento →", en:"View event page →"},
+    "act-ws-date": {es:"20 nov. 2025", en:"20 Nov 2025"},
+    "act-pon-title": {es:"Ponencias en congresos científicos", en:"Conference presentations"},
+    "act-pon-desc": {es:"Presentaciones de resultados de investigación en congresos nacionales e internacionales, incluyendo el XVIII Simposio Latinoamericano de Polímeros (SLAP 2024, Puerto Varas) y las XVII Jornadas Latinoamericanas de Tecnología del Caucho (Lima, 2023).", en:"Research results presented at national and international conferences, including the XVIII Latin American Polymer Symposium (SLAP 2024, Puerto Varas) and the XVII Latin American Rubber Technology Conference (Lima, 2023)."},
+    "act-pon-link": {es:"Ver historial de ponencias →", en:"View presentation history →"},
+    "act-col-title": {es:"Colaboración académica y formación", en:"Academic collaboration and training"},
+    "act-col-desc": {es:"Estadías de investigación en ICTP-CSIC Madrid (2023, 2025), charlas de difusión en Colombia, supervisión de 4 prácticas y pasantías, y evaluación externa en la Universidad de Chile.", en:"Research stays at ICTP-CSIC Madrid (2023, 2025), outreach talks in Colombia, supervision of 4 internships and placements, and external examining at Universidad de Chile."},
+    "act-link-full": {es:"Ver registro completo →", en:"View full record →"},
+    "act-nexo-title": {es:"Programa NEXO-FCQ · Laboratorio \"Síntesis de Nylon\"", en:"NEXO-FCQ Program · \"Nylon Synthesis\" laboratory"},
+    "act-nexo-desc": {es:"Experiencias de laboratorio para estudiantes de enseñanza media en el marco del Programa NEXO de la FCQ-UdeC. El Dr. Héctor Aguilar Bolados dirige la síntesis de Nylon 6,6 por polimerización por condensación. 4 visitas realizadas, más de 76 estudiantes participantes (2025–2026).", en:"Hands-on laboratory sessions for secondary school students within the NEXO Program of FCQ-UdeC. Dr. Héctor Aguilar Bolados leads the synthesis of Nylon 6,6 by condensation polymerization. 4 visits so far, with more than 76 participating students (2025–2026)."},
+    "act-nexo-link": {es:"Ver registro de visitas →", en:"View visit record →"},
+    "act-rev-title": {es:"Revisión por pares · Revistas científicas internacionales", en:"Peer review · International scientific journals"},
+    "act-rev-desc": {es:"Actividad de evaluación de manuscritos para revistas indexadas ISI/Scopus, registrada y verificada en ORCID con sincronización desde Web of Science, ACS, Springer Nature y Wiley. 52 revisiones totales en 14 revistas.", en:"Manuscript reviewing for ISI/Scopus-indexed journals, recorded and verified in ORCID through synchronization with Web of Science, ACS, Springer Nature and Wiley. 52 reviews in total across 14 journals."},
+    "stay-ictp-title": {es:"Estancia de investigación — ICTP-CSIC, Madrid, España", en:"Research stay — ICTP-CSIC, Madrid, Spain"},
+    "stay-htw-title": {es:"Estancia de investigación — HTW Dresden, Alemania", en:"Research stay — HTW Dresden, Germany"},
+    "stay-upv-title": {es:"Estancia de investigación — UPV/EHU, San Sebastián, España", en:"Research stay — UPV/EHU, San Sebastián, Spain"},
+    "stay-ictp-desc": {es:"Visita científica al Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), invitado por el Prof. Dr. Miguel Ángel López Manchado. Colaboración científica, planificación de proyectos, tesis e intercambio de estudiantes de postgrado.", en:"Scientific visit to the Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), at the invitation of Prof. Dr. Miguel Ángel López Manchado. Scientific collaboration, planning of projects and theses, and exchange of graduate students."},
+    "stay-htw-desc": {es:"Visita científica a la Hochschule für Technik und Wirtschaft Dresden (HTW Dresden), invitado por la Prof. Dr. Kathrin Harre. Actividades de colaboración en el marco del Fondecyt Regular 1251697 y co-supervisión de tesis de máster de Franz Bauer y Tide Miestrasch.", en:"Scientific visit to the Hochschule für Technik und Wirtschaft Dresden (HTW Dresden), at the invitation of Prof. Dr. Kathrin Harre. Collaborative work within Fondecyt Regular 1251697 and co-supervision of the master's theses of Franz Bauer and Tide Miestrasch."},
+    "stay-upv-desc": {es:"Visita científica al Centro de Física de Materiales (CFM-CSIC/UPV·EHU), invitado por el Prof. Dr. Ángel Alegría. Actividades de caracterización de materiales y colaboración científica en el marco del Fondecyt Regular 1251697.", en:"Scientific visit to the Centro de Física de Materiales (CFM-CSIC/UPV·EHU), at the invitation of Prof. Dr. Ángel Alegría. Materials characterization and scientific collaboration within Fondecyt Regular 1251697."},
+    "stay-ictp26-desc": {es:"Visita científica al Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), invitado por el Prof. Dr. Miguel Ángel López Manchado. Caracterización de nanocompositos poliméricos y actividades técnicas conjuntas en el marco del Fondecyt Regular 1251697.", en:"Scientific visit to the Instituto de Ciencia y Tecnología de Polímeros (ICTP-CSIC), at the invitation of Prof. Dr. Miguel Ángel López Manchado. Characterization of polymer nanocomposites and joint technical work within Fondecyt Regular 1251697."},
+    "date-oct25": {es:"14–25 oct. 2025", en:"14–25 Oct 2025"},
+    "date-jun26": {es:"22–26 jun. 2026", en:"22–26 Jun 2026"},
+    "date-jul26a": {es:"29 jun. – 3 jul. 2026", en:"29 Jun – 3 Jul 2026"},
+    "date-jul26b": {es:"5–10 jul. 2026", en:"5–10 Jul 2026"},
+    "date-oct23": {es:"02–06 oct. 2023", en:"2–6 Oct 2023"},
+    "date-sep23": {es:"Sep. 2023", en:"Sep 2023"},
+    "date-dic22": {es:"Dic. 2022", en:"Dec 2022"},
+    "date-nov25": {es:"Nov. 2025", en:"Nov 2025"},
+    "date-oct24": {es:"Oct. 2024", en:"Oct 2024"},
+    "iaea-1-title": {es:"Curso regional OIEA: Modification of Synthetic Polymers Waste", en:"IAEA regional course: Modification of Synthetic Polymers Waste"},
+    "iaea-2-title": {es:"Curso regional OIEA: Modification of Natural Polymers Waste", en:"IAEA regional course: Modification of Natural Polymers Waste"},
+    "iaea-desc": {es:"Participación como asistente. Centro Atómico de Ezeiza, CNEA, Buenos Aires, Argentina.", en:"Attended as participant. Centro Atómico de Ezeiza, CNEA, Buenos Aires, Argentina."},
+    "courses-title": {es:"Creación de asignaturas de posgrado", en:"Creation of graduate courses"},
+    "courses-desc": {es:"\"Ciencia y Tecnología de Cauchos y Elastómeros\" para Magíster y Doctorado en Química, UdeC. Aprobadas noviembre 2025.", en:"\"Ciencia y Tecnología de Cauchos y Elastómeros\" (Rubber and Elastomer Science and Technology) for the MSc and PhD programs in Chemistry, UdeC. Approved November 2025."},
+    "patent-title": {es:"Solicitud de patente de invención: modificación química de partículas de madera", en:"Patent application: chemical modification of wood particles"},
+    "patent-desc": {es:"Solicitud N° 2024-3221 presentada ante el Instituto Nacional de Propiedad Industrial, Chile.", en:"Application No. 2024-3221 filed with the Instituto Nacional de Propiedad Industrial, Chile."},
+    "datasets-pub-p": {es:"Conjuntos de datos experimentales vinculados a artículos publicados en revistas ISI/Scopus. Depositados en Zenodo bajo licencia CC-BY 4.0.", en:"Experimental datasets linked to articles published in ISI/Scopus journals. Deposited in Zenodo under a CC-BY 4.0 license."},
+    "ds-1-title": {es:"Datos mecánicos y térmicos: fluoroelastómero/grafito/Bi₂O₃", en:"Mechanical and thermal data: fluoroelastomer/graphite/Bi₂O₃"},
+    "ds-1-desc": {es:"Ensayos mecánicos y térmicos de compositos fluoroelastoméricos para blindaje gamma. Asociado a Polymer Composites 2024.", en:"Mechanical and thermal tests of fluoroelastomer composites for gamma shielding. Linked to Polymer Composites 2024."},
+    "ds-2-title": {es:"Espectros FTIR y Raman: compositos EPDM/Bi₂O₃/grafeno", en:"FTIR and Raman spectra: EPDM/Bi₂O₃/graphene composites"},
+    "ds-2-desc": {es:"Espectros de infrarrojo y Raman de compuestos EPDM con Bi₂O₃ y nanoplaquetas de grafeno. Asociado a Polymers 2024.", en:"Infrared and Raman spectra of EPDM compounds with Bi₂O₃ and graphene nanoplatelets. Linked to Polymers 2024."},
+    "ds-3-title": {es:"Datos de atenuación gamma: fluoroelastómeros con grafito y Bi₂O₃", en:"Gamma attenuation data: fluoroelastomers with graphite and Bi₂O₃"},
+    "ds-3-desc": {es:"Coeficientes de atenuación lineal y másico para distintas formulaciones de compositos fluoroelastoméricos a múltiples energías.", en:"Linear and mass attenuation coefficients for several fluoroelastomer composite formulations at multiple energies."},
+    "ds-4-title": {es:"Propiedades mecánicas y microbiológicas: caucho natural/Eucalyptus nitens", en:"Mechanical and microbiological properties: natural rubber/Eucalyptus nitens"},
+    "ds-4-desc": {es:"Datos de tensión-deformación e inhibición microbiológica de materiales elastoméricos con subproductos de Eucalyptus nitens.", en:"Stress–strain and microbial inhibition data for elastomeric materials containing Eucalyptus nitens by-products."},
+    "ds-5-badge": {es:"<i class=\"ti ti-database\" style=\"font-size:12px\"></i> Repositorio UdeC", en:"<i class=\"ti ti-database\"></i> UdeC Repository"},
+    "ds-5-title": {es:"Tesis: compuestos EPDM/grafeno/Bi₂O₃ — Gabriela Álvarez Cortez", en:"Thesis: EPDM/graphene/Bi₂O₃ compounds — Gabriela Álvarez Cortez"},
+    "ds-5-desc": {es:"Tesis de Magíster completa con datos de síntesis, caracterización y propiedades físico-mecánicas de compositos EPDM.", en:"Full master's thesis with synthesis, characterization and physical-mechanical property data for EPDM composites."},
+    "ds-format": {es:"Formato", en:"Format"},
+    "ds-license": {es:"Licencia", en:"License"},
+    "ds-year": {es:"Año", en:"Year"},
+    "ds-pdf-data": {es:"<strong data-t=\"ds-format\">Formato</strong>PDF + datos", en:"<strong data-t=\"ds-format\">Format</strong>PDF + data"},
+    "ds-zenodo-link": {es:"<i class=\"ti ti-external-link\" style=\"font-size:11px\"></i> Acceder en Zenodo", en:"<i class=\"ti ti-external-link\"></i> Access on Zenodo"},
+    "bds-repo-p": {es:"Datos generados en el marco del proyecto <strong style=\"color:var(--text);\">FONDEQUIP EQM250110</strong> — Espectrómetro BDS 50. Este repositorio centraliza las mediciones de espectroscopía dieléctrica e impedancia realizadas con el equipamiento adquirido, disponibles para la comunidad científica nacional e internacional bajo acceso abierto.", en:"Data generated within the <strong style=\"color:var(--text);\">FONDEQUIP EQM250110</strong> project — BDS 50 spectrometer. This repository brings together the dielectric and impedance spectroscopy measurements made with this instrument, openly available to the national and international scientific community."},
+    "bds-prep-p": {es:"Los enlaces a los datasets en Zenodo se irán incorporando a medida que los datos sean procesados y depositados. Todos los conjuntos incluyen datos crudos, parámetros de medición y README con metodología.", en:"Links to the Zenodo datasets will be added as data are processed and deposited. Every dataset includes raw data, measurement parameters and a README describing the methodology."},
+    "ds-soon": {es:"<i class=\"ti ti-clock\" style=\"font-size:12px\"></i> Próximamente", en:"<i class=\"ti ti-clock\"></i> Coming soon"},
+    "bds-ds-1-title": {es:"Espectros dieléctricos: nanocompositos elastoméricos con grafeno", en:"Dielectric spectra: elastomeric nanocomposites with graphene"},
+    "bds-ds-1-desc": {es:"Mediciones BDS de permitividad y conductividad en función de la frecuencia (10⁻² – 10⁷ Hz) para nanocompositos con distintas cargas de grafeno.", en:"BDS measurements of permittivity and conductivity as a function of frequency (10⁻² – 10⁷ Hz) for nanocomposites with different graphene loadings."},
+    "bds-ds-2-title": {es:"Espectros de impedancia: fluoroelastómeros con Bi₂O₃", en:"Impedance spectra: fluoroelastomers with Bi₂O₃"},
+    "bds-ds-2-desc": {es:"Datos de espectroscopía de impedancia compleja de compositos fluoroelastoméricos con distintos contenidos de Bi₂O₃ y materiales grafíticos.", en:"Complex impedance spectroscopy data for fluoroelastomer composites with different contents of Bi₂O₃ and graphitic materials."},
+    "bds-ds-3-title": {es:"Dinámica dieléctrica: biopolímeros y vitrimeros bio-basados", en:"Dielectric dynamics: biopolymers and bio-based vitrimers"},
+    "bds-ds-3-desc": {es:"Mediciones de relajación dieléctrica y transición vítrea en sistemas poliméricos bio-basados analizados con el espectrómetro BDS 50.", en:"Dielectric relaxation and glass transition measurements on bio-based polymer systems, analyzed with the BDS 50 spectrometer."},
+    "ds-in-prep": {es:"Dataset en preparación", en:"Dataset in preparation"},
+    "bds-contact-p": {es:"Para acceder anticipadamente a datos o colaborar en el uso del equipamiento BDS 50, contacte directamente al laboratorio. El acceso nacional al espectrómetro es parte del compromiso del proyecto FONDEQUIP.", en:"For early access to data, or to collaborate on use of the BDS 50, please contact the laboratory directly. National access to the spectrometer is part of the FONDEQUIP project commitment."},
+    "label-fair": {es:"Principios FAIR — cómo acceder y reutilizar nuestros datos", en:"FAIR principles — how to access and reuse our data"},
+    "contact-label-pi": {es:"Investigador principal", en:"Principal Investigator"},
+    "contact-pi-val": {es:"Dr. Héctor Esteban Aguilar Bolados<br>Profesor Asociado · Departamento de Polímeros", en:"Dr. Héctor Esteban Aguilar Bolados<br>Associate Professor · Department of Polymers"},
+    "contact-label-mail": {es:"Correo electrónico", en:"Email"},
+    "contact-label-addr": {es:"Dirección", en:"Address"},
+    "contact-addr-val": {es:"Departamento de Polímeros · Facultad de Ciencias Químicas<br>Universidad de Concepción<br>Víctor Lamas 1290, Concepción, Chile", en:"Department of Polymers · Faculty of Chemical Sciences<br>Universidad de Concepción<br>Víctor Lamas 1290, Concepción, Chile"},
+    "contact-label-prof": {es:"Perfiles académicos", en:"Academic profiles"},
+    "form-title": {es:"Formulario de contacto", en:"Contact form"},
+    "form-opt-1": {es:"Colaboración académica", en:"Academic collaboration"},
+    "form-opt-2": {es:"Postulación al grupo (Magíster/Doctorado)", en:"Joining the group (MSc/PhD)"},
+    "form-opt-3": {es:"Consulta sobre datos abiertos", en:"Open data enquiry"},
+    "form-opt-4": {es:"Asesoría técnica en materiales", en:"Technical advice on materials"},
+    "form-opt-5": {es:"Otro", en:"Other"},
+    "form-ph-nombre": {es:"Su nombre", en:"Your name"},
+    "form-ph-email": {es:"correo@institución.cl", en:"name@institution.edu"},
+    "form-ph-inst": {es:"Universidad o empresa", en:"University or company"},
+    "form-ph-msg": {es:"Describa su consulta o propuesta...", en:"Describe your enquiry or proposal..."},
+    "metrics-live": {es:"Datos en tiempo real · OpenAlex", en:"Live data · OpenAlex"},
+    "metrics-error": {es:"No se pudo cargar datos de OpenAlex", en:"Could not load data from OpenAlex"},
+    "menu-aria": {es:"Menú", en:"Menu"},
+    "ig-copied": {es:"Texto copiado — pégalo en tu post de Instagram", en:"Text copied — paste it into your Instagram post"},
+  });
+
+  // Restore the language chosen on a previous visit
+  try { if (localStorage.getItem('a2p2-lang') === 'en') setLang('en'); } catch (e) {}
 
   function toggleMenu() {
     const burger = document.getElementById('burger');
